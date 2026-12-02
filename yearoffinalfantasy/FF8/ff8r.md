@@ -9,7 +9,7 @@ permalink: /yearoffinalfantasy/ff8r/
 **System**: Steam (PC)  
 **Release Date**: September 3, 2019  
 **Related Sub-Series**: [Final Fantasy VIII Series](/yearoffinalfantasy/ff8series/)  
-**Date Played**: November 8, 2026 through...  
+**Date Played**: November 8, 2026 through November 26, 2026
 
 ### Verdict
 
@@ -19,7 +19,7 @@ To Do
 
 ### Order
 **Previous Game**: [Dirge of Cerberus Lost Episode: Final Fantasy VII](/yearoffinalfantasy/ff7docle/)  
-**Next Game**: TBD  
+**Next Game**: [Final Fantasy IX](/yearoffinalfantasy/ff9/)  
 
 ### Links
 

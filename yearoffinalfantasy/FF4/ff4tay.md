@@ -6,6 +6,11 @@ permalink: /yearoffinalfantasy/ff4tay/
 
 # Final Fantasy IV: The After Years
 
+<figure style="float: right; margin: 0 0 20px 20px; width: 260px;">
+  <img src="/assets/images/FF/ff4tay.gif" alt="Ceodore from Final Fantasy IV: The After Years" style="width: 100%; border-radius: 8px;">
+  <figcaption><strong>Ceodore</strong><br>after discovering what game he's in</figcaption>
+</figure>
+
 **System**: Steam (PC)  
 **Release Date**: May 11, 2015  
 **Related Sub-Series**: [Final Fantasy IV Series](/yearoffinalfantasy/ff4series/)  
