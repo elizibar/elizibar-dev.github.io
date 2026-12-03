@@ -12,6 +12,9 @@ A place to ramble about games, streams, movies, and whatever else without it get
 
 ## Issues
 
+* **[Issue 3 - Final Fantasy IX Begins](/newsletter/2026-12-02-issue-3)** - December 2, 2026  
+  Finished Final Fantasy VIII (and expanded on the Squall theory), started Final Fantasy IX, wrapped the last of FEARtober, watched Willard plus some anime, and found a Mirror's Edge music video.
+
 * **[Issue 2 - Let's Be Thankful](/newsletter/2026-11-25-issue-2)** - November 25, 2026  
   Thanksgiving edition with Final Fantasy VIII progress (and a Squall theory), GTA VI thoughts, outages and AI rants, the FEAR 3 multiplayer wrap, and more bad movie watching.
 
