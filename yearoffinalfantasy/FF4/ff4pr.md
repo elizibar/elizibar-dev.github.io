@@ -20,17 +20,19 @@ permalink: /yearoffinalfantasy/ff4pr/
 
 Loved it. The Pixel Remaster quality-of-life updates make an already fun experience even more fun.
 
-Final Fantasy IV delivers a solid story, good music, good graphics, and good gameplay. It is hard to single out one standout element when so much of it lands. It was not the first SNES Final Fantasy I played (that was the one released as Final Fantasy III in North America), but coming back to it years later really drives home how big a leap it was from the NES games onto the new hardware.
+Final Fantasy IV is one of the great classic JRPGs and there are people out there for whom this is their favorite RPG of all time, much less of this console generation. That's some tough competition with the likes of its Square peers, Final Fantasy VI and Chrono Trigger right there.
+
+Final Fantasy IV delivers a solid story, good music, good graphics, and good gameplay. It is hard to single out one standout element when so much of it lands perfectly. It was not the first SNES Final Fantasy which I played as a kid (that was the one released as *Final Fantasy III* in North America), but coming back to it years later really drives home how big a leap it was from the NES games onto the new hardware generation. The sprite fidelity went up, the way the camera pans around the map is smoother, the music is legendary.
 
 I expected to have a blast. I had an even bigger blast than I expected.
 
-This is an easy recommendation with no reservations. There are too many good decisions to list: Cecil and Kain both working through their own redemption arcs, the exploration of love and consequences, Tellah’s revenge, and more. The story and characters are excellent.
+This is an easy recommendation with no reservations. There are too many good decisions to list: Cecil and Kain both working through their own redemption arcs, the exploration of love and consequences, Tellah’s revenge, and more. The story and characters are excellent. Unforgettable in its grand arcs and key moments, even years or a decade since the last time I played it.
 
-The one clear annoyance is the game’s obsession with extremely rare encounters for rare loot. Things like the Pink Flans or the Mindflayer summon simply do not respect your time.
+The one clear annoyance is the game’s obsession with extremely rare encounters for rare loot. Things like the Pink Flans or the Mindflayer summon simply do not respect your time as a player. Back in the day, as a kid, when you've got one game and endless afternoons to play, it's maybe a little different, but many of us don't live in that world anymore.
 
-Relative to the first six games, this is probably the second-best Final Fantasy, and that is before the Pixel Remaster enhancements. The soundtrack slaps; the Lunar theme in particular carries that otherworldly feel perfectly. Difficulty sits a bit on the easy side even without intentional overleveling, but a few fights can still surprise a strong party.
+Relative to the first six games in the series, this is probably the second-best Final Fantasy, and that is before the Pixel Remaster enhancements come along to help keep things rolling. The soundtrack slaps. The Lunar theme in particular carries that otherworldly feel perfectly. Difficulty sits a bit on the easy side even without intentional overleveling, but a few fights can still surprise a strong party.
 
-I have a lot of other things I should play, but I might come back to this one. I should check whether Free Enterprise-style randomizer tools work with the Pixel Remaster; that could be neat. The optional rare drops do set a bad tone for 100% completion, though. The grind required for full completion is ludicrous.
+I have a lot of other things I should play, but I might come back to this one for a challenge run or the like, which seem pretty popular. I should check whether Free Enterprise-style randomizer tools work with the Pixel Remaster, that could be neat. The optional rare drops do set a bad tone for 100% completion, though. The grind required for full completion is ludicrous.
 
 ### YouTube Links
 
