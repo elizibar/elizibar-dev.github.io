@@ -6,25 +6,25 @@ permalink: /yearoffinalfantasy/ff8series/
 
 # Final Fantasy VIII Series
 
-*Final Fantasy VIII* (1999) is the eighth mainline entry in the series. It was developed by Square for the PlayStation and follows Squall Leonhart and a group of young SeeD mercenaries as they are drawn into a conflict involving the sorceress Edea, time compression, and the larger forces shaping their world. The game is known for its junction system (which ties character stats and abilities to Guardian Forces), a more realistic character design style for the time, and a strong focus on its cast of teenage protagonists.
+*Final Fantasy VIII* (1999) is the eighth mainline entry in the Final Fantasy series. Developed by Squaresoft (pre-Enix) for the PlayStation, it follows Squall Leonhart and a group of young SeeD mercenaries as they come of age during a time of conflict on the world, kicked off by the ascension of the Sorceress over a militaristic state, then facing dangers from larger forces shaping their world. The game is built around its junction system, trying character stats and abilities to Gauardian Forces (the game's versions of Summons), and featuers a more realistic character design style than Final Fantasy VII, with a strong focus on its cast of teenage protagonists.
 
-Unlike Final Fantasy VII, VIII did not receive a large multimedia compilation. Its extended presence is relatively small.
+Unlike Final Fantasy VII, or some of the later entries in the series, Final Fantasy VIII doesn't have an extended multimedia franchise presence. VIII is a single game that stands on its own.
 
 ### Ports and Remasters
 
-The original game received a PC port in 2000. A full remaster, *Final Fantasy VIII Remastered*, was released in 2019 for modern platforms (PlayStation 4, Xbox One, Nintendo Switch, PC, and later mobile). The Remaster includes updated character models, higher resolution, and quality-of-life options while keeping the core systems intact.
+Originally released on the Sony Playstation in 1999, the original version received a PC port in 2000. A full remaster, *Final Fantasy VIII Remastered*, was released in 2019 for modern platforms (PlayStation 4, Xbox One, Nintendo Switch, PC, and later mobile). The Remaster brings updated character models, overall higher resolution graphics, and quality-of-life options while it keeps the core systems intact, jank and all.
 
 ### Triple Triad
 
-Triple Triad, the collectible card minigame introduced in Final Fantasy VIII, became one of the most popular side activities in the series. It later appeared in *Final Fantasy XIV* as a fully supported feature and received an official mobile version inside the *Final Fantasy Portal App* (launched in 2015). The Portal App version added cards from across the Final Fantasy series and supported online play, though Square Enix ended service for Triple Triad in the app in late 2024.
+A core feature of Final Fantasy VIII is *Triple Triad*, a collectible card minigame that provides a non-combat means of character growth throughout the game. Triple Triad has reappeared multiple times and is the enduring reference other Final Fantasy titles make back to VIII. It's been available for cellphones in the *Final Fantasy Portal App* (launched in 2025), which added cards from across the series and supported online play until Square Enix ended service for the app in late 2024. Tirple Triad is also part of *Final Fantasy XIV*, added in patch 2.51, where it remains a playable minigame at the Manderville Gold Saucer.
 
 Fan-made ports and digital versions of Triple Triad have also circulated for years.
 
 ### Other Appearances
 
-Characters from Final Fantasy VIII, particularly Squall and Rinoa, have appeared in crossover titles such as the *Dissidia Final Fantasy* series and various rhythm and mobile games.
+Characters from Final Fantasy VIII have appeared in crossover titles such as the *Dissidia Final Fantasy* series and various rhythm and mobile games.
 
-Reception for the main game has long been mixed-to-positive. Many players praise the story, characters, and soundtrack, while others find the junction system and drawing mechanics cumbersome. The Remaster is generally viewed as a solid way to revisit the game on modern hardware.
+Reception for Final Fantasy VIII is mixed, with the junction and magic systems drawing criticism for being cumbersome or obscure while the music and world design lift it. Having played the Remaster available on Steam, I can attest that it is a great way to revisit the game on modern hardware.
 
 # Games
 
