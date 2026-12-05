@@ -18,19 +18,23 @@ permalink: /yearoffinalfantasy/ff33d/
 
 ### Verdict
 
-Final Fantasy III is probably the biggest slog of the first three games, and the 3D remaster somehow feels even slower than I remember the NES version being. There are things I like about it, but overall it left me with a very mixed feeling.
+Final Fantasy III is probably the biggest slog of the first three Final Fantasy games, and the 3D remaster somehow feels even slower than I remember the NES version being. There are things I like about it, but overall it left me with a very mixed feeling.
 
-The job system is the real highlight. Final Fantasy I locked you into fixed classes, Final Fantasy II let characters do everything, and III is the one that lets you freely change the party to meet different challenges. That flexibility is still satisfying. On the downside, several jobs feel like one-trick ponies meant for a specific moment (Scholar is the clearest example), so the actual variety in useful party setups is more limited than it first appears.
+The job system is the real highlight. Final Fantasy I locked you into fixed classes (though with the 'advanced' job change later on), Final Fantasy II let characters do everything, and III is the one that lets you freely change the party to meet different challenges. That flexibility is still satisfying. On the downside, several jobs feel like one-trick ponies meant for a specific moment (Scholar is the clearest example), so the actual variety in useful party setups is more limited than it first appears.
 
-Some of the 3D models and environments look surprisingly good. Combat, though, felt even slower to resolve than I wanted, and the menus in this version are clunky. The soundtrack is mostly forgettable outside of "Roaming Sheep," which is the one track that still sticks with me.
+Some of the 3D models and environments look surprisingly good. Combat, though, felt even slower to resolve than I wanted or could stand, and the menus in this version are clunky. The soundtrack is mostly forgettable outside of "Roaming Sheep," which is the one track that still sticks with me.
 
 Difficulty is all over the place. Bring the right jobs and many areas become trivial; then the game suddenly demands you turn the party into frogs or inflict Mini to progress, forcing a full rebuild. The constant new movement methods on the overworld (and having to swap between different airships) also got annoying. The early airship ram is a fun, memorable moment, but the later game wears out its welcome. By the end I was not having a lot of fun and wrote an AutoHotkey script to handle grinding for me after coming straight off the already grindy Final Fantasy II.
 
 The story feels thin. The early stretch is fine, but the villain’s scheme never became compelling and the whole thing grows increasingly meh as it goes.
 
-I cannot recommend this version. I have not played the Pixel Remaster yet, but if it has the same quality-of-life features as the other Pixel Remasters I expect it plays better. I will not replay this 3D version; it holds nothing for me. The achievements are especially unfun, requiring you to level every job on every character. I did the optional superboss (after more scripted grinding) but freely admit I downloaded a save to pop the final job-mastery achievement rather than let the script run for that long.
+I can't recommend this version. I haven't played the Pixel Remaster yet, but if it has the same quality-of-life features as the other Pixel Remasters I expect it plays better. I will not replay this 3D version, it holds nothing for me. The achievements are especially unfun, requiring you to level every job on every character. I did the optional superboss (after more AutoHotKey scripted grinding) but freely admit I downloaded a save I found online to pop the final job-mastery achievement rather than let the script run for that long. Sheer grinding misery, because the combat isn't a joy. Some games give you combat and it's fun, or entertaining at least to watch, but this is just a slog.
+
+**Addendum from 9 or so months later**: I can't actually remember what the evil scheme was at this point, this plot is forgettable.
 
 ### YouTube Links
+
+* [Bahamut Boss Fight Short](https://youtube.com/shorts/OcJ8egyrna0)
 
 ### Order
 **Previous Game**: [Final Fantasy II Pixel Remaster](/yearoffinalfantasy/ff2pr/)  
