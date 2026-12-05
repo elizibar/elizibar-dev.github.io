@@ -46,7 +46,7 @@ Final Fantasy VIII is flawed but unique Final Fantasy game that gives contradict
 
 ### Gallery
 
-| [![Screenshot](/assets/images/FF/FF8/kankat.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF8/kankat.png) |
+| [![Screenshot](/assets/images/FF/FF8/kankat.png){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF8/kankat.png) |
 | :---: |
 | *This is what happens when you click that rename redeem at the wrong moment. (Base image taken from "[Brothers](https://finalfantasy.fandom.com/wiki/Brothers_%28Final_Fantasy_VIII%29)" article on the Final Fantasy VIII wiki at Fandom and is licensed under the Creative Commons Attribution-Share Alike License, which I think this means this one meme image is also licensed under the Creative Commons Attribution-Share Alike License. Look at all that legal boilerplate for a joke. Is this funny?)* |
 
