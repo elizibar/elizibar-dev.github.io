@@ -26,6 +26,12 @@ Characters from Final Fantasy VIII have appeared in crossover titles such as the
 
 Reception for Final Fantasy VIII is mixed, with the junction and magic systems drawing criticism for being cumbersome or obscure while the music and world design lift it. Having played the Remaster available on Steam, I can attest that it is a great way to revisit the game on modern hardware.
 
+### Mods and Such
+
+One great thing about games being available on PC is the modding scene, and while in our playthrough of the Remastered version we didn't explore it too much, I did make use of the Hyne Save Editor to smooth over some rough edges in the playthrough (like somehow missing getting the Battle Meter from Cid).
+
+* [Hyne Save Editor on Nexus](https://www.nexusmods.com/finalfantasy8/mods/5)
+
 # Games
 
 [Final Fantasy VIII Remastered](/yearoffinalfantasy/ff8r/)
