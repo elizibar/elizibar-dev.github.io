@@ -32,7 +32,7 @@ This is the first Final Fantasy game that tries to tell a narrative, with charac
 
 If you want to experience Final Fantasy II, this is the version I can recommend. It plays well, it feels good, it looks good. Having that said, I don't know that I'll ever revisit Final Fantasy II. Maybe I might pick up the GBA or PSP version at some point, to see what bonus materials come in those releases that isn't present in this one. I don't know that I can really recommend Final Fantasy II as a JRPG experience over other games in the series, but this update is a lot better than the original NES experience.
 
-And if you're on the 100% achievement grind, this one 's not too bad. I had serious fear that we were going to need to grind every spell and every stat to the maximum, but that wasn't the case. The achievements only require leveling one weapon and one spell to level 16 rather than maximizing them for all characters.
+And if you're on the 100% achievement grind, this one's not too bad. I had serious fear that we were going to need to grind every spell and every stat to the maximum, but that wasn't the case. The achievements only require leveling one weapon and one spell to level 16 rather than maximizing them for all characters.
 
 One side story from the first time I played the Famicom version years ago: my save got corrupted and left me with characters holding nonsense items as equipment and weird stats. It ended up feeling a lot like I'd already finished the early grind-phase, just with party members that looked completely broken in the menu.
 
