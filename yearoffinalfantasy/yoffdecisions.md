@@ -1,5 +1,5 @@
 ---
-title: "Game Name"
+title: "Year of Final Fantasy Community Decisions"
 layout: default
 permalink: /yearoffinalfantasy/decisions/
 ---
@@ -76,7 +76,7 @@ The community decided I should fight the FF7 superbosses in **silly ways**.
 
 ![Decision 11](/assets/images/FF/YOFF/decision11.png){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}
 
-## Decision 12 - Moot Point about FF7 game ordeer
+## Decision 12 - Moot Point about FF7 game order
 
 The community decided I'd play **Before Crisis**, but then the Ever Crisis shutdown hit and we had to grind that game.
 
