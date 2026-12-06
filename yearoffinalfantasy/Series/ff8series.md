@@ -6,25 +6,31 @@ permalink: /yearoffinalfantasy/ff8series/
 
 # Final Fantasy VIII Series
 
-*Final Fantasy VIII* (1999) is the eighth mainline entry in the Final Fantasy series. Developed by Squaresoft (pre-Enix) for the PlayStation, it follows Squall Leonhart and a group of young SeeD mercenaries as they come of age during a time of conflict on the world, kicked off by the ascension of the Sorceress over a militaristic state, then facing dangers from larger forces shaping their world. The game is built around its junction system, trying character stats and abilities to Gauardian Forces (the game's versions of Summons), and featuers a more realistic character design style than Final Fantasy VII, with a strong focus on its cast of teenage protagonists.
+Depending on how you count them, *Final Fantasy VIII* (1999) is either the 8th or 10th game in the Final Fantasy series. It was developed by Squaresoft (before the merger with Enix) for the Sony Playstation.
 
-Unlike Final Fantasy VII, or some of the later entries in the series, Final Fantasy VIII doesn't have an extended multimedia franchise presence. VIII is a single game that stands on its own.
+Final Fantasy VIII follows Squall Leonhart and his classmates at Balamb Garden as they come of age in a school that also hires itself out as a mercenary army. Their first challenge is just surviving their school assignments, then they're thrown into a military conflict, insurgent subterfuge, and a world-altering conflict against "The Sorceress." Through it all, their interpersonal relationships shape world events as the mercenary SeeD crew from Garden fights to save the world.
+
+When you think about it, it's a weird premise. The context of it comes as a reaction by the development team, wanting to escape the themes of FF7 by exploring younger characters and trying to focus on the challenges they face, with lighter themes. I'm not so sure they accomplished the 'lighter' themes. There's no environmental catastrophe to avert, but FF8 still features a looming end of the world and personal betrayals. 
+
+The core of the story is built around a love story. The couple in the love story start off not getting along particularly well. For their own reasons, they're both closed off from others. But as they work together, they grow together. They learn to open up, they learn to trust, and then finally they both start to love with one of them being a little slower on the uptick. It's a beautiful story to see in action.
+
+In its mechanics, and world design, Final Fantasy VIII takes a very different approach from previous Final Fantasies. It features the Junction system which ties magic to character statistics via FF8's versions of Summons (called Guardian Forces), and also makes far stronger use of Limit Breaks as a combat mechanic than any other Final Fantasy game. The world is also more realistic in terms of its character designs, even if the structures and designs of things are otherworldly sometimes like the actual Garden building design.
+
+Final Fantasy VIII stands on its own. There's the original game, some ports, and that's it. It doesn't have the extensive media presence that other Final Fantasy VII games have.
 
 ### Ports and Remasters
 
-Originally released on the Sony Playstation in 1999, the original version received a PC port in 2000. A full remaster, *Final Fantasy VIII Remastered*, was released in 2019 for modern platforms (PlayStation 4, Xbox One, Nintendo Switch, PC, and later mobile). The Remaster brings updated character models, overall higher resolution graphics, and quality-of-life options while it keeps the core systems intact, jank and all.
+As said up at the top, Final Fantasy VIII was originally released for the Sony Playstation in 1999. There's a PC port from 2000, which I didn't know about until around 2010 when I saw someone playing it instead of the Playstation version. A full remaster of the game, called *Final Fantasy VIII Remastered*, was released in 2019 for modern platforms, like Steam on PC. The remaster doesn't touch the underlying gameplay, even the janky parts, but it does bring updated character models, higher resolution graphics, and quality-of-life improvements such as playing at 3x speed.
 
 ### Triple Triad
 
-A core feature of Final Fantasy VIII is *Triple Triad*, a collectible card minigame that provides a non-combat means of character growth throughout the game. Triple Triad has reappeared multiple times and is the enduring reference other Final Fantasy titles make back to VIII. It's been available for cellphones in the *Final Fantasy Portal App* (launched in 2025), which added cards from across the series and supported online play until Square Enix ended service for the app in late 2024. Tirple Triad is also part of *Final Fantasy XIV*, added in patch 2.51, where it remains a playable minigame at the Manderville Gold Saucer.
+A core feature of Final Fantasy VIII is *Triple Triad*, a collectible card minigame. Triple Triad provides a non-combat means of character growth in Final Fantasy VIII, and can sometimes be frustrating with the rules and the way they spread through regions in the game, especially the Random rule which is my personal bane.
 
-Fan-made ports and digital versions of Triple Triad have also circulated for years.
+FF8 doesn't have companion books or films, but Triple Triad has shown up in other places. There's one or two official cellphone ports of it, I'm pretty sure I had one on my phone circa 2011 but I can't find a reference to prove it, and it was part of the Final Fantasy Portal App until they sunset the game there. Triple Triad is also available as a minigame in *Final Fantasy XIV*. You can find fangame Triple Triad ports/adaptations out there on sites like itch.io.
 
 ### Other Appearances
 
-Characters from Final Fantasy VIII have appeared in crossover titles such as the *Dissidia Final Fantasy* series and various rhythm and mobile games.
-
-Reception for Final Fantasy VIII is mixed, with the junction and magic systems drawing criticism for being cumbersome or obscure while the music and world design lift it. Having played the Remaster available on Steam, I can attest that it is a great way to revisit the game on modern hardware.
+FF8 characters rarely show up in other media and the game doesn't really have the presence in the collective consciousness as FF7 or FF10 do. The characters do show up in some crossover titles like the *Dissidia* series, mobile games, and *FF Resonance*.
 
 ### Mods and Such
 
