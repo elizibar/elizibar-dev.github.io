@@ -18,7 +18,7 @@ permalink: /yearoffinalfantasy/ff2pr/
 
 ### Verdict
 
-Our second gaming experience in the Year of Final Fantasy, Final Fantasy II Pixel Remaster is the second game in the series and it tries some bold new things mechanically and took their first stab at characterizations and a more personal story.
+Our second gaming experience in the Year of Final Fantasy, *Final Fantasy II Pixel Remaster* is the second game in the series. It takes what the first game did and  builds on it. FF2 tries some bold new things mechanically and took the series's first stab at characterizations and a more personal story.
 
 First, the Pixel Remaster has the same quality of life features that came over from the first Final Fantasy game's Pixel Remaster. It provides mini-maps which are a nice addition, especially with the achievements that demand getting every treasure chest on the way to finishing the game. It also has some tunables to help with the progression of the player characters (boosts for different skills and gil). I liked the look and presentation of this version, it made it feel more modern and fresh compared to the original NES version while still feeling like Final Fantasy II.
 
