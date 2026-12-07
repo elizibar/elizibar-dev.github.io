@@ -6,9 +6,13 @@ permalink: /yearoffinalfantasy/ff3series/
 
 # Final Fantasy III Series
 
-The third game in the series, as you might have guessed by the name, *Final Fantasy III* (1990) is the third game in the series. It was released originally for the Famicom and wasn't released in Western markets. The original version of the game still hasn't been released, or even a slightly improved version as seen with prior Final Fantasy games. An English release didn't come until the 3D remake for the Nintendo DS in 2006.
+The third game in the series, *Final Fantasy III* (1990) is also the third game officially played in The Year of Final Fantasy. It was released originally for the Famicom and wasn't released in Western markets. The original version of the game still hasn't been released, or even a slightly improved version as seen with prior Final Fantasy games. An English release didn't come until the 3D remake for the Nintendo DS in 2006. We finally got a pixel art version with the Pixel Remaster release.
+
+As a reaction to how FF2 was received, FF3 returned to a "level" system like the original Final Fantasy, even importing the character classes. Unlike in FF1, FF3 let your characters change their classes (called Jobs) as the game goes on.
 
 Because of all that, many people's first experience playing Final Fantasy III was playing a ROMhack version of it with a fan translation.
+
+Much like Final Fantasy II, because FF3 didn't come out in the US, the FF3 name was given to what Japan saw as Final Fantasy VI.
 
 Major versions and ports include:
 
