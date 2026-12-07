@@ -17,7 +17,7 @@ Much like Final Fantasy II, because FF3 didn't come out in the US, the FF3 name 
 Major versions and ports include:
 
 - **Famicom** (April 27, 1990, Japan) - The original release.
-- **Nintendo DS 3D Remake** (2006) - Complete 3D remake of the original. It's first English release and the one we first played for the Year of Final Fantasy.
+- **Nintendo DS 3D Remake** (2006) - Complete 3D remake of the original. Its first English release and the one we first played for the Year of Final Fantasy.
 - **Pixel Remaster** (2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - This is the first pixel graphic release of FF3 in English with the usual Pixel Remaster updates.
 
 ### Other Media
