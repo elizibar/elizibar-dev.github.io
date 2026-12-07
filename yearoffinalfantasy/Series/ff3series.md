@@ -6,19 +6,21 @@ permalink: /yearoffinalfantasy/ff3series/
 
 # Final Fantasy III Series
 
-*Final Fantasy III* (1990) is the third mainline entry in the series. It was developed by Square for the Famicom and released only in Japan at the time. The game follows four orphans chosen by the crystals who set out to restore balance to the world. It is best known for introducing the flexible job system that lets characters freely switch classes and combine abilities, a feature that would influence many later games in the series.
+The third game in the series, as you might have guessed by the name, *Final Fantasy III* (1990) is the third game in the series. It was released originally for the Famicom and wasn't released in Western markets. The original version of the game still hasn't been released, or even a slightly improved version as seen with prior Final Fantasy games. An English release didn't come until the 3D remake for the Nintendo DS in 2006.
 
-A note on the naming: when Square localized the series for North America, they skipped the real Final Fantasy II and III. The game released in the US as "Final Fantasy III" on the Super Nintendo was actually *Final Fantasy VI*. The original Final Fantasy III did not receive an official English release of its 2D version until the Pixel Remaster in 2021. A full 3D remake on the Nintendo DS in 2006 was the first time the game left Japan.
+Because of all that, many people's first experience playing Final Fantasy III was playing a ROMhack version of it with a fan translation.
 
 Major versions and ports include:
 
 - **Famicom** (April 27, 1990, Japan) - The original release.
-- **Nintendo DS 3D Remake** (2006) - Complete 3D remake that finally brought the game to Western audiences. Later ported to iOS, Android, PSP, and PC.
-- **Pixel Remaster** (2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - First official international release of the original 2D version, with updated pixel art, rearranged soundtrack, and modern quality-of-life features.
+- **Nintendo DS 3D Remake** (2006) - Complete 3D remake of the original. It's first English release and the one we first played for the Year of Final Fantasy.
+- **Pixel Remaster** (2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - This is the first pixel graphic release of FF3 in English with the usual Pixel Remaster updates.
 
-An early manga adaptation titled *Yūkyū no Kaze Densetsu Final Fantasy III* ("Eternal Legend of the Wind") was published in Japan in 1992, with story by Kenji Terada and art by Yū Kinutani. Like the FFII novel, it remains a Japan-only curiosity with no official English release.
+### Other Media
 
-Reception for the original was positive in Japan, with particular praise for the job system. The long delay in seeing an official Western release of the 2D version meant many players first experienced the game through the DS remake. The Pixel Remaster has generally been well received as a clean and accessible way to play the classic version.
+There is a manga adaptation of Final Fantasy III titled *Yūkyū no Kaze Densetsu Final Fantasy III* ("Eternal Legend of the Wind") out there, but as far as I can tell it doesn't have an English release available.
+
+*Final Fantasy I * II * III: Memory of Heroes* anthology release contains a section based on Final Fantasy III and has an available English translation.
 
 # Games
 
