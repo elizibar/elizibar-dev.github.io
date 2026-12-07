@@ -6,23 +6,25 @@ permalink: /yearoffinalfantasy/ff2series/
 
 # Final Fantasy II Series
 
-*Final Fantasy II* (1988) is the second mainline entry in the series. It was developed by Square for the Famicom and originally released only in Japan. The game follows Firion and his allies as they join a rebellion against the expanding Palamecian Empire. It is notable for introducing a skill-based progression system where characters improve the abilities they use rather than gaining traditional experience levels, a design that remains divisive among players.
+*Final Fantasy II* for the Famicom is, as you might have guessed by the name, the second Final Fantasy game released. For a long time it was only available in Japan, so many people's first experiences was playing it as a ROM with some kind of fan translation patch applied to it. It wasn't until the Playstation-era that Final Fantasy II finally reached American shores as part of the Final Fantasy Origins anthology release.
 
-A quick note on the naming: when Square brought the series to North America, they skipped the real Final Fantasy II and III. The game released in the US as "Final Fantasy II" on the Super Nintendo was actually *Final Fantasy IV*. The true Final Fantasy II did not see an official English release until the PlayStation *Origins* collection in 2003.
+One note on naming is that when Final Fantasy IV on the SNES was brought over to the US, Square renamed it to Final Fantasy II, causing some amount of confusion and mystery among fans. I remember as a kid hearing about the "secret" Final Fantasy games only available in Japan.
 
-Major versions and ports include:
+I doubt this is a comprehensive list of ports, but I'm trying to hit the high points.
 
-- **Famicom** (December 17, 1988, Japan) - The original release.
-- **WonderSwan Color** (2001, Japan) - First major visual upgrade.
-- **PlayStation - Final Fantasy Origins** (2002-2003) - Enhanced version that brought the game to Western audiences for the first time.
-- **Game Boy Advance - Final Fantasy I & II: Dawn of Souls** (2004) - Added quality-of-life improvements and bonus content.
-- **PlayStation Portable - 20th Anniversary Edition** (2007) - Further refinements and additional features.
-- **Mobile / iOS / Android** (various, 2010 onward)
-- **Pixel Remaster** (2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - Modern pixel-art remaster with rearranged soundtrack and quality-of-life options.
+- **Famicom** (December 17, 1988, Japan) - The original.
+- **WonderSwan Color** (2001, Japan) - This release has graphical updates.
+- **PlayStation - Final Fantasy Origins** (2002-2003) - This relase has the updated graphics and includes FMVs.
+- **Game Boy Advance - Final Fantasy I & II: Dawn of Souls** (2004) - Dawn of Souls includes updated graphics and some bonus content.
+- **PlayStation Portable - 20th Anniversary Edition** (2007)
+- **Mobile / iOS / Android** - Square Enix has ported Final Fantasy II to a lot of different mobile platforms
+- **Pixel Remaster** (2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - The Pixel Remaster port has updated pixel graphics and lots of quality-of-life features that I found great while playing through it.
 
-There is also an early official novelization, *Final Fantasy II: Muma no Meikyū* ("Labyrinth of Nightmare"), written by Kenji Terada and published in Japan in 1989. It is a fairly obscure Japan-only release and has never received an English translation.
+### Other Media
 
-Reception has long been mixed. The story and characters are often praised relative to the first game, while the unique leveling system is frequently cited as a source of frustration due to the grinding it can encourage. Later ports and the Pixel Remaster have made the game more approachable for modern players.
+There is a Japan-only novelization of the game named *Final Fantasy II: Muma no Meikyu* (Labyrinth of Nightmare) that came out in 1989. It was written by Kenji Terada. As far as I can tell, it never got an English translation.
+
+The *Final Fantasy I * II * III: Memory of Heroes* book contains a section adapting the story of Final Fantasy II. Final Fantasy I * II * III: Memory of Heroes does have an English translation available for purchase.
 
 # Games
 

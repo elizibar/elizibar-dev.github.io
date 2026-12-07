@@ -30,7 +30,7 @@ Final Fantasy has been ported, remade, re-released more times than any other Fin
 - **Mobile / iOS / Android / Windows Phone** (various, starting 2004-2012) - They've ported Final Fantasy to everything from Japanese feature phones to modern phone platforms.
 - **Pixel Remaster** (2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - This is very nice version with updated pixel art graphics, a remastered soundtrack, and some quality-of-life features that I found pretty cool while playing it. It is missing all the bonus content from previous rereleases.
 
-##### Other Materia
+### Other Material
 
 Searching around the internet, I see that there is an unofficial manga adaptation of it out there which might have a fan translation available. And I'd originally thought I'd found a reference to an unofficial novelization but that looks like a mistake and was a reference to the *Final Fantasy I * II * III: Memory of Heroes* collection which contains stories adapting the first three Final Fantasy games.
 
