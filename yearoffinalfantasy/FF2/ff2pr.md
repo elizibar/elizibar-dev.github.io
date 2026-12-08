@@ -34,7 +34,7 @@ If you want to experience Final Fantasy II, this is the version I can recommend.
 
 And if you're on the 100% achievement grind, this one's not too bad. I had serious fear that we were going to need to grind every spell and every stat to the maximum, but that wasn't the case. The achievements only require leveling one weapon and one spell to level 16 rather than maximizing them for all characters.
 
-One side story from the first time I played the Famicom version years ago: my save got corrupted and left me with characters holding nonsense items as equipment and weird stats. It ended up feeling a lot like I'd already finished the early grind-phase, just with party members that looked completely broken in the menu.
+One side story from the first time I played the Famicom version years ago: my save got corrupted and left me with characters holding nonsense items as equipment and weird stats. I basically got to skip the grind and plowed right on through the game with some very silly goobers as my party.
 
 ### YouTube Links
 
