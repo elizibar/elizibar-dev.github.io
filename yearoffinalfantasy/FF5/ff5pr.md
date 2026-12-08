@@ -15,13 +15,21 @@ permalink: /yearoffinalfantasy/ff5pr/
 
 Going from The After Years to this Pixel Remaster was joyous.
 
-I had forgotten a lot of the details before this replay, but the Battle at the Big Bridge always stuck with me, and doing it again was a great time. I knew I was going to enjoy the game and I did. This is a strong way to play Final Fantasy V; the Pixel Remaster additions make it a smooth experience.
+I'd forgotten a lot of the details of *Final Fantasy V* before starting this replay, so a lot of this material felt fresh and fun.
 
-Standout moments include the Big Bridge fight, the big mid-game sacrifice, and returning to the main character’s hometown with "Home, Sweet Home" playing. The job system is fun and interesting, and Blue Magic plus the process of figuring out how to learn it adds a satisfying layer of experimentation. The downside is that there is so much Blue Magic you would never reasonably discover all of it without either hundreds of hours or a guide.
+The story in FF5 is basically a bad guy wants to blow everything up. Pretty straightforward, and while there's a little depth to it, there's not that much. The plot goes into the same bucket as Final Fantasy III where I have trouble remembering most of it. Having said that, there are some stand-out moments. The Battle at the Big Bridge is hype, because it's a fun encounter and has great music with it.
 
-It may be the "least" of the three SNES Final Fantasies, but it is still a great game. Playing through the early entries in order really shows Square inventing and refining the JRPG genre; in terms of mechanical interest and ambition this one is a clear step up from Final Fantasy IV. The soundtrack has some real standouts. The Big Bridge battle theme is fire, and "Home, Sweet Home" carries a hopeful melancholy that lands hard. Difficulty is reasonable, pacing is brisk, and the overall experience feels good.
+On the music front, FF5 has maybe my favorite single piece of music from any Final Fantasy game. When you return to the main character's hometown, a track named "Home, Sweet Home" plays, and it carries in its simple tune a ton of emotion and melancholic longing. Really great stuff and it's also a good character moment because the song reveals some hidden depth of character. And that moment ties into the game's overall themes of loss, growth, and responsibility.
 
-The story leans hard into character losses and "the feels," so it can get a bit depressing in places, but the ending payoff is uplifting and satisfying. I don't feel an active need to replay it, it runs a bit long when there are so many other good games waiting. The achievements are frustrating, though. There are a lot of one-time visit areas, so missing a single chest or hidden item can spoil the 100% completion goals.
+FF5 brings back the Job system from FF3, but it packs in a little bit more mix-and-match with the jobs, allowing for some customization in the party. I kind of like the Blue Magic system in Final Fantasy V, and I think this might be the first game, not just an FF game, that had a similar "learn attacks from enemies" mechanics. I could be wrong, but it feels fresh and interesting here, though getting all of the Blue Magics can be a frustrating affair if you're not following or guide. Getting some of those abilities requires a counter-intuitive set of actions, like feeding items to enemies so that they can use the ability at all.
+
+FF5 may the 'least' or at least the 'lesser' of the three SNES-era Final Fantasies, but it's a good time. It maybe runs a little long if you're trying to get all of the cheevos in the Pixel Remaster version, like we did on stream. There's a whole community out there for this game with ongoing challenge runs of specific party builds, which proves the game is highly replayable.
+
+Though for myself, I don't know that I'm really going to come back and revisit FF5 any time soon. We've got a lot of other Final Fantasy to play, and having beaten it a few times i"m pretty satisfied with it. Great fun, reasonable difficulty, good pacing. It just feels good to play.
+
+And a side observation, but it's been fascinating playing all of this Final Fantasy so far. I've basically gotten to see Square inventing the JRPG genre of games and then taking that foundation and innovating it both mechanically and artistically.
+
+Also big dog Gilgamesh is introduced with this one, and I know the same Gilgamesh shows up in FF8, but I'm told that all the other appearances of the character are actually the Gilgamesh from this game. That's a pretty fun connection between games, even if it's only at the easter egg level.
 
 ### YouTube Links
 
