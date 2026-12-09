@@ -15,7 +15,7 @@ Here's a sampling of the releases of Final Fantasy IV, including the 3D Remake.
 - **Super Famicom / SNES** (July 19, 1991 Japan / November 23, 1991 North America) - The North American version was slightly altered and released under the Final Fantasy II title.
 - **PlayStation** (1997 Japan, later in collections) - Added FMV cutscenes.
 - **WonderSwan Color** (2002, Japan)
-- **Game Boy Advance - Final Fantasy IV Advance** (2005) - Includes some bonuc content.
+- **Game Boy Advance - Final Fantasy IV Advance** (2005) - Includes some bonus content.
 - **Nintendo DS 3D Remake** (2007-2008) - Full 3D remake of FF4, replacing the spritework with 3D models.
 - **PlayStation Portable - Final Fantasy IV: The Complete Collection** (2011) - Bundled the original game with *Final Fantasy IV: The After Years* and an additional scenario.
 - **Pixel Remaster** (September 8, 2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - Modern 2D remaster of the original version with rearranged soundtrack and quality-of-life options.
