@@ -6,21 +6,17 @@ permalink: /yearoffinalfantasy/ff6series/
 
 # Final Fantasy VI Series
 
-*Final Fantasy VI* (1994) is the sixth mainline entry in the series. It was developed by Square for the Super Famicom and is often regarded as one of the high points of the 2D era. The game features a large ensemble cast, a story that shifts from rebellion against an empire to a more personal struggle against a world-ending threat, and the magicite system that lets characters learn spells and abilities from Espers. It is frequently praised for its characters, music, and the scale of its narrative.
+*Final Fantasy VI* (1994) is the sixth Final Fantasy game in the numbered series, the seventh overall (including Final Fantasy Mystic Quest), and the fourth game released in the United States (again including Mystic Quest). Originally release for the Super Famicom, it was brought to the US as *Final Fantasy III*. Where FF5 brought mechanical depth into the series, FF6 went back to what FF4 had done and leaned heavily into its story and its characters.
 
-A note on the naming: when Square localized the series for North America, they skipped the real Final Fantasy II and III. The game released in the US as "Final Fantasy III" on the Super Nintendo was actually *Final Fantasy VI*. Later re-releases restored the correct numbering.
+The original SNES release, like FF4, was heavily edited by Ted Woolsey to meet Nintendo of America's guidelines, censoring things like religious references or rough language, some sprites were edited. Much like FF4, this resulted in some amusing moments like "Son of a submariner!" Later English releases updated the translation.
 
-The original North American SNES version also saw a number of content changes to meet Nintendo of America’s guidelines at the time. Religious references were softened (Holy became Pearl, for example), some dialogue was cleaned up, and several sprites were retouched. Female Espers and certain enemy sprites had clothing extended or adjusted to reduce exposure, cigarette smoke was removed from some character sprites, and pub signs were changed to cafes. Later ports and the Pixel Remaster restored much of the original presentation and used more accurate translations.
+Here are some of the ports of the game. One thing I do remember also, this might be one of the first times a console game got an update. The original cartridge on the SNES had a bug relating to one of the characters when using an ability. Square released an updated cartridge in later production runs that fixed that bug.
 
-Major versions and ports include:
-
-- **Super Famicom / SNES** (April 2, 1994 Japan / October 11, 1994 North America) - The original release. The North American version carried the Final Fantasy III title and the censorship changes noted above.
-- **PlayStation** (1999) - First time the game was released outside Japan under its correct number. Included in collections with added FMV sequences.
-- **Game Boy Advance - Final Fantasy VI Advance** (2006-2007) - Added new Espers, a bonus dungeon, and quality-of-life features.
+- **Super Famicom / SNES** (April 2, 1994 Japan / October 11, 1994 North America) - The original game, with localization differences between FF6 Japan and FF3 US.
+- **PlayStation** (1999) - The first time the game was released outside Japan under its correct number. This version added FMVs.
+- **Game Boy Advance - Final Fantasy VI Advance** (2006-2007) - This version added bonus content like new espers and a dungeon.
 - **Mobile / iOS / Android / PC** (2014-2015)
-- **Pixel Remaster** (February 23, 2022 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - Modern 2D remaster with rearranged soundtrack, updated pixel art, and modern quality-of-life options. Uses a cleaner translation and largely uncensored visuals.
-
-Reception has been consistently excellent. Final Fantasy VI is widely considered one of the strongest entries in the series for its story, cast, and soundtrack. The Pixel Remaster is generally viewed as a clean and accessible way to experience the game, though some players still prefer earlier versions for specific bonus content or presentation choices.
+- **Pixel Remaster** (February 23, 2022 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - The modern remastered release with a new soundtrack, but it lacks the bonus features of the GBA version.
 
 # Games
 
