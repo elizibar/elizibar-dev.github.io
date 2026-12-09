@@ -24,7 +24,7 @@ Reception has been consistently excellent. Final Fantasy VI is widely considered
 
 # Games
 
-[Final Fantasy VI Pixel Remaster](/yearoffinalfantasy/ff6pr/)
+- [Final Fantasy VI Pixel Remaster](/yearoffinalfantasy/ff6pr/)
 
 ### Links
 
