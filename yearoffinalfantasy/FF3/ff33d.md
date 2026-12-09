@@ -18,7 +18,7 @@ permalink: /yearoffinalfantasy/ff33d/
 
 ### Verdict
 
-*Final Fantasy III* is the third game we played in The Year or Final Fantasy and the short version of the summary is that it was a slog. I remember the Famicom version having a good bit of grind to it, especially on the way to maximizing your characters but the 3D remaster somehow just felt slow to play.
+*Final Fantasy III* is the third game we played in The Year of Final Fantasy and the short version of the summary is that it was a slog. I remember the Famicom version having a good bit of grind to it, especially on the way to maximizing your characters but the 3D remaster somehow just felt slow to play.
 
 The job system, introduced here, is a real highlight of the game. Final Fantasy I locked you into fixed classes (though with the "Advanced" class change later on). Final Fantasy II let any character do anything and everything. Final Fantasy III is the one that lets you specialize your party to tackle particular challenges. That flexibility to design your own party is satisfying when it works. On the downside, not all of the jobs are particularly useful, and several feel like one trick ponies meant for a specific moment in the game. As an example, the Scholar job really feels like it's meant for a single boss fight. Because of that sort of thing, and the obsolescence of some jobs over time, the number of useful party setups is more limited than it first appears.
 
