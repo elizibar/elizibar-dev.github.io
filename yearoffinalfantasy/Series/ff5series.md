@@ -26,8 +26,8 @@ I remember seeing this in video rental stores, and when we were talking about th
 
 # Games and Media
 
-[Final Fantasy V Pixel Remaster](/yearoffinalfantasy/ff5pr/)
-[Final Fantasy: Legend of the Crystals](/yearoffinalfantasy/ff5loc/)
+- [Final Fantasy V Pixel Remaster](/yearoffinalfantasy/ff5pr/)
+- [Final Fantasy: Legend of the Crystals](/yearoffinalfantasy/ff5loc/)
 
 ### Links
 

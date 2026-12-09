@@ -38,10 +38,12 @@ Searching around the internet, I see that there is an unofficial manga adaptatio
 
 Stranger of Paradise: Final Fantasy Origin is an action-RPG spin-off of Final Fantasy that looks like a completely wild thing to exist. It's not just that it's an action-RPG, or that it was developed by Team Ninja, no, it's an alternate universe version of Final Fantasy which is also a prequel. That blows my mind. Also the protagonist is named Jack, in a Final Fantasy game, and that also blows my mind. Even Clive from FF16 has a more exotic sounding name than just "Jack."
 
-# Games
+ # Games and Media
 
-[Final Fantasy Pixel Remaster](/yearoffinalfantasy/ff1pr/)  
-**Stranger of Paradise Final Fantasy Origin**
+- [Final Fantasy Pixel Remaster](/yearoffinalfantasy/ff1pr/)  
+- **Stranger of Paradise Final Fantasy Origin**
+- **Final Fantasy I * II * III: Memory of Heroes**
+- **Unofficial Manga**
 
 ### Links
 

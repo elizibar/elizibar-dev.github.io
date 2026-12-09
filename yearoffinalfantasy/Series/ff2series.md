@@ -32,9 +32,11 @@ The entire SaGa series of games, marketed as Final Fantasy Legend in the US for 
 
 I'm a big fan of SaGa Frontier on the Playstation, but only vaguely remember the first FFL game as being depressing... and also for powerleveling myself real hard at the start of the game kind of like what I do with FF2.
 
-# Games
+# Games and Media
 
-[Final Fantasy II Pixel Remaster](/yearoffinalfantasy/ff2pr/)
+- [Final Fantasy II Pixel Remaster](/yearoffinalfantasy/ff2pr/)
+- **Final Fantasy I * II * III: Memory of Heroes**
+- **Final Fantasy II: Muma no Meikyu (Labyrinth of Nightmare)**
 
 ### Links
 

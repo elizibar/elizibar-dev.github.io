@@ -26,10 +26,12 @@ There is a manga adaptation of Final Fantasy III titled *Yūkyū no Kaze Densets
 
 *Final Fantasy I * II * III: Memory of Heroes* anthology release contains a section based on Final Fantasy III and has an available English translation.
 
-# Games
+# Games and Media
 
-[Final Fantasy III Pixel Remaster](/yearoffinalfantasy/ff3pr/)  
-[Final Fantasy III 3D Remaster](/yearoffinalfantasy/ff33d/)
+- [Final Fantasy III Pixel Remaster](/yearoffinalfantasy/ff3pr/)  
+- [Final Fantasy III 3D Remaster](/yearoffinalfantasy/ff33d/)
+- **Final Fantasy I * II * III: Memory of Heroes**
+- **Yūkyū no Kaze Densetsu Final Fantasy III ("Eternal Legend of the Wind")**
 
 ### Links
 

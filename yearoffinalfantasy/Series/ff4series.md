@@ -30,9 +30,9 @@ The version we played for The Year of Final Fantasy was the Steam release, which
 
 # Games
 
-[Final Fantasy IV Pixel Remaster](/yearoffinalfantasy/ff4pr/)  
-[Final Fantasy IV 3D Remaster](/yearoffinalfantasy/ff4ds/)  
-[Final Fantasy IV: The After Years](/yearoffinalfantasy/ff4after/)
+- [Final Fantasy IV Pixel Remaster](/yearoffinalfantasy/ff4pr/)  
+- [Final Fantasy IV 3D Remaster](/yearoffinalfantasy/ff4ds/)  
+- [Final Fantasy IV: The After Years](/yearoffinalfantasy/ff4after/)
 
 ### Links
 
