@@ -6,7 +6,7 @@ permalink: /yearoffinalfantasy/ff6series/
 
 # Final Fantasy VI Series
 
-*Final Fantasy VI* (1994) is the sixth Final Fantasy game in the numbered series, the seventh overall (including Final Fantasy Mystic Quest), and the fourth game released in the United States (again including Mystic Quest). Originally release for the Super Famicom, it was brought to North America as *Final Fantasy III*. Where FF5 brought mechanical depth into the series, FF6 went back to what FF4 had done so well and leaned heavily into its story and its characters.
+*Final Fantasy VI* (1994) is the sixth Final Fantasy game in the numbered series, the seventh overall (including Final Fantasy Mystic Quest), and the fourth game released in the United States (again including Mystic Quest). Originally released for the Super Famicom, it was brought to North America as *Final Fantasy III*. Where FF5 brought mechanical depth into the series, FF6 went back to what FF4 had done so well and leaned heavily into its story and its characters.
 
 The original SNES release, like FF4, was heavily edited by Ted Woolsey to meet Nintendo of America's guidelines, censoring things like religious references or rough language, some sprites were edited. Much like FF4, this resulted in some amusing moments like "Son of a submariner!" Later English releases updated the translation.
 
