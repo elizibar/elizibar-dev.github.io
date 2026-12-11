@@ -8,7 +8,7 @@ permalink: /yearoffinalfantasy/ff4pr/
 
 <figure style="float: right; margin: 0 0 20px 20px; width: 260px;">
   <img src="/assets/images/FF/ff4cid.gif" alt="Cid, Engineer and Luchadore, from Final Fantasy IV" style="width: 100%; border-radius: 8px;">
-  <figcaption><strong>Cid Pollendina</strong><br>Engineer and Luchadore</figcaption>
+  <figcaption><strong>Cid Pollendina</strong><br>Engineer and Luchador</figcaption>
 </figure>
 
 **System**: Steam (PC)  
@@ -28,7 +28,7 @@ FF4 was not the first SNES Final Fantasy which I played as a kid (that was the o
 
 I expected to have a blast streaming this. And I had an even bigger blast than I expected.
 
-This is an easy recommendation with no reservations. There are too many good decisions to list: Cecil and Kain both working through their own redemption arcs, the exploration of love and consequences, Tellah’s revenge, and more. The story and characters are excellent. Unforgettable in its grand arcs and key moments, even years or a decade since the last time I played it.
+This is an easy recommendation with no reservations. There are too many good decisions to list: Cecil and Kain both working through their own redemption arcs, the exploration of love and consequences, Tellah's revenge, and more. The story and characters are excellent. Unforgettable in its grand arcs and key moments, even years or a decade since the last time I played it.
 
 The only negative I can dredge up is that this game is obsessed with rare encounters. Things like the Pink Flans or the Mindflayer summon simply do not respect your time as a player with tiny odds of getting the encounter. Back in the day, as a kid, when you've got one game and endless afternoons to play, it's maybe a little different, but many of us don't live in that world anymore. On the other hand, if you're just playing the game, you don't need to participate in any of this silliness and you can just enjoy the fun parts.
 
