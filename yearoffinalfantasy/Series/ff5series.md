@@ -16,7 +16,7 @@ This is a list of some of the ports available for Final Fantasy V:
 - **PlayStation - Final Fantasy Anthology** (1998-1999) - This bundle was the first time that FF5 was released in the West.
 - **Game Boy Advance - Final Fantasy V Advance** (2006) - The GBA version added new jobs and a bonus dungeon.
 - **Mobile / iOS / Android / PC** (2013-2015)
-- **Pixel Remaster** (November 10, 2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - This is a remaster a rearranged soundtrack and updated presentation, and the usual Pixel Remaster goodies that I love.
+- **Pixel Remaster** (November 10, 2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - This is a remaster with a rearranged soundtrack and updated presentation, and the usual Pixel Remaster goodies that I love.
 
 ### Final Fantasy: Legend of the Crystals
 
