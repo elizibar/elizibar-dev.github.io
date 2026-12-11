@@ -12,11 +12,11 @@ Final Fantasy V was first released for the Super Famicom, and we didn't get it i
 
 This is a list of some of the ports available for Final Fantasy V:
 
-- **Super Famicom** (December 6, 1992, Japan) - The original release, never brought to the US.
-- **PlayStation - Final Fantasy Anthology** (1998-1999) - The first official English release, bundled with Final Fantasy VI in the West.
-- **Game Boy Advance - Final Fantasy V Advance** (2006) - Added new jobs and a bonus dungeon.
+- **Super Famicom** (December 6, 1992, Japan) - This is the original release and was never brought to the US.
+- **PlayStation - Final Fantasy Anthology** (1998-1999) - This bundle was the first time that FF5 was released in the West.
+- **Game Boy Advance - Final Fantasy V Advance** (2006) - The GBA version added new jobs and a bonus dungeon.
 - **Mobile / iOS / Android / PC** (2013-2015)
-- **Pixel Remaster** (November 10, 2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - A modern 2D remaster with rearranged soundtrack and updated presentation, plus the usual Pixel Remaster goodies.
+- **Pixel Remaster** (November 10, 2021 on Steam/mobile; 2023 on Switch/PS4; 2024 on Xbox) - This is a remaster a rearranged soundtrack and updated presentation, and the usual Pixel Remaster goodies that I love.
 
 ### Final Fantasy: Legend of the Crystals
 
