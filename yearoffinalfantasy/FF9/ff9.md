@@ -26,4 +26,9 @@ To Do
 - [FINAL FANTASY IX on Steam](https://store.steampowered.com/app/377840/FINAL_FANTASY_IX/)
 - [Final Fantasy IX on Wikipedia](https://en.wikipedia.org/wiki/Final_Fantasy_IX)
 
+#### Mods
+
+[Memoria](https://github.com/Albeoris/Memoria)
+[Hades Workshop Modding Tools](https://github.com/Tirlititi/Hades-Workshop)
+
 [Return to the Year of Final Fantasy](/yearoffinalfantasy/)
