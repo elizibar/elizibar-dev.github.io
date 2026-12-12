@@ -13,17 +13,23 @@ permalink: /yearoffinalfantasy/ff6pr/
 
 ### Verdict
 
-Loved it. So much fun to play.
+Loved it. *Final Fantasy VI* is so much fun to play.
 
-The story stands out hard. You start the game blind to the world, and by the halfway point you are swearing revenge against a tyrannical god. That progression is huge, and the cast is full of great characters - each with their own quirks and roles so none of them feel redundant. If I had to pick three peak moments: the opera scene, the transition between worlds, and the final fight. The rest of the game is packed with memorable fights, mechanical variety across the party, and character beats that stick.
+The story in FF6 (or FF3 if you were in North America in the 90s) stands out as exemplary. With the exception of the two optional characters, the cast all get satisfying character arcs in the backdrop of fighting against the Evil Empire, at first, and struggling to survive, recover, and topple the world-wide threat that emnates from the Empire. Your point of view character is Terra, the core protagonist of the game, and you start out with her knowing little to nothing about the world. So from her point of view the adventure begins and you the player get to experience people and places for the first time as she's also having those experiences. It's a good way to bring in a story.
 
-Expectations were high going in. The Pixel Remaster features helped it clear even that bar. Presentation is superb - music, graphics, menus, all of it. I would absolutely recommend the game, and this version in particular. It is missing some of the GBA version’s extra boss fights, which is a shame, but what is here looks and plays great.
+Each of the characters brings a unique ability to combat and a unique dynamic to the group. The game has enough time to develop them as characters. And you the player get to see how they grow as people, how they interact with each other, the arcs that they go through as the world changes. 
 
-If you take your time and explore, it is a pretty easy game outside of a few select encounters. Overleveling is easy, and once you understand how Espers affect character growth the whole thing becomes very manageable. Soundtrack and presentation are immaculate.
+In addition to their own abilities, characters can all learn magic through the assistance of the magical Esper beings who will, over time, teach a player character how to cast a certain group of spells. Equipping an Espert also allows the character to call on that Esper in battle and call it in for some sometimes spectacular combat effects.
 
-Relative to the rest of the SNES era, this is a top-2 JRPG on the system. Final Fantasy IV is close behind it; the real competition for the crown is Chrono Trigger.
+Final Fantasy VI isn't a particularly difficult game. It's entirely possible to power up through the brute force of getting XP and overpower the end game. In fact, if you're going for achievements in the Pixel Remaster version you'll be doing a fair bit of that. But the game's difficulty is such that lower level runs are possible, and outside of a couple fixed and optional encounters there is rarely a level or gear-check to slow things down.
 
-I might replay Final Fantasy VI someday, but if I do it will be to try a different version. Grinding the Steam achievements is a bit of a chore, though less painful than Final Fantasy III’s. Missing a treasure chest in a one-time visit area and losing an achievement for it still sucks.
+My expectations were super high going into this run, and somehow those sky-high hopes were met. The Pixel Remaster features really helped. It spruced up the presentation and brought an updated soundtrack. It's a great version of the game, though it's missing the bonus material from the GBA release.
+
+I've played quite a few RPGs (not just JRPGs) on the SNES, and this is a top-2 contender for best JRPG on the system. Final Fantasy IV is close behind Final Fantasy VI, and Chrono Trigger is right there neck-and-neck with it for the crown.
+
+I will likely replay Final Fantasy VI, but I expect to try out the GBA release with its bonus content since I've never played that version before. But don't let that statement slow you down on your way to try the Pixel Remaster, this version rocks.
+
+Maybe one final thought, as advice for developers: Achievements that are missable kind of suck. Imagine not getting an achievement because you missed a single treasure chest or enemy 20 hours into the game in a place you can't return to. Stuff like that is why I keep having to scout out achievement guides on all of these Final Fantasy games as we play them.
 
 ### YouTube Links
 
