@@ -6,17 +6,19 @@ permalink: /yearoffinalfantasy/ff7series/
 
 # Final Fantasy VII Series
 
-*Final Fantasy VII* (1997) is the seventh mainline entry in the series and one of the most influential RPGs ever made. Originally released on the PlayStation, it follows Cloud Strife and a group of rebels as they confront the Shinra Electric Power Company and the larger threat of Sephiroth and the Planet itself. The game introduced many players to cinematic storytelling in games, a large open world after the Midgar section, and a memorable cast of characters. It has been re-released and remastered many times across platforms.
+*Final Fantasy VII* (1997) is the seventh numbered Final Fantasy release, and the 8th overall if you count Mystic Quest. It's also one of the most influential RPGs that was mad. Final Fantasy VII was the Playstation roasting onto the scene and showing the world that Nintendo not only had competition, but the competition could provide visuals unlike anything anyone had seen up to that point on a console. Even other games that were doing FMV (Full-Motion Video), whether we're talking a full-on interactive movie or wild cutscenes in a game, didn't combine the interactible characters overtop of moving FMV. It really is no wonder that Square went with Sony as their platform of choice over Nintendo's offering in the 32-bit era.
 
-Square Enix later expanded the world through the *Compilation of Final Fantasy VII*, a multimedia project that includes prequels, sequels, films, novels, and mobile games. More recently the story has been reimagined in the ongoing *Final Fantasy VII Remake* project.
+FF7 follows Cloud Strife, an ex-SOLDIER operative turned mercenary, and a group of rebels as they confront the Shinra Electric Power Company. From the urban dystopia of Midgar, the plot soon introduces the malevolence of another SOLDIER agent named Sephiroth. These forces collide to determine the fate of the planet. The game brings cinematic storytelling with its plotline and introduces large open world and a memorable cast of characters. It has been re-release and remastered many times.
 
-### Prequels and Early Compilation Titles
+Squre Enix later expanded the setting and the story with the *Compilation of Final Fantasy VII*, a multimedia project that encompasses additional games, films, and novels. More recently the *Final Fantasy VII Remake* project remade and reimagined the original storyline with higher fidelity graphics and more action-oriented gameplay.
 
-**Before Crisis: Final Fantasy VII** (2004-2007, mobile, Japan only) focuses on the Turks in the years leading up to the original game. It was an episodic mobile title that never received an official Western release.
+### Compilation of Final Fantasy VIII
 
-**Crisis Core: Final Fantasy VII** (2007, PSP) is a prequel centered on Zack Fair. It expands on the Nibelheim incident and Zack’s relationship with Cloud and Aerith. The original PSP version is the one that first told this story. A full remaster, *Crisis Core -Final Fantasy VII- Reunion* (2022), later updated the graphics, combat, and voice acting to better match the style of the Remake project. Both versions cover the same core narrative, but Reunion is the more modern and widely available way to play it now.
+**Before Crisis: Final Fantasy VII** (2004-2007, mobile, Japan only) is a game that focuses on the Turks in the years leading up to the story of FF7. The game was released in episodic pieces for Japanese feature phones and was never localized for the Western market.
 
-### Advent Children and Related Media
+**Crisis Core: Final Fantasy VII** (2007, PSP) is a prequel centered on Zack Fair, a character that was a bit of a side-character in the original FF7's story. It expands on the Nibelheim incident that is the core of the Final Fantasy VII story and Zack’s relationship with protagonists Cloud and Aerith. Originally released for the Sony PSP, it was also remastered for modern platforms with the *Crisis Core -Final Fantasy VII- Reunion* (2022) version.
+
+#### Advent Children and Related Media
 
 **Final Fantasy VII: Advent Children** (2005, with the expanded *Advent Children Complete* in 2009) is a CGI film set two years after the original game. It follows Cloud as he deals with the lingering effects of Geostigma and a new threat connected to Sephiroth’s remnants.
 
@@ -28,7 +30,7 @@ Square Enix later expanded the world through the *Compilation of Final Fantasy V
 
 A lesser-known Japan-only short novel from 2020, *The Investigation Unit Within the Painting*, was also written by Nojima. It focuses on Ifalna, young Aerith, and the Turks roughly fifteen years before the original game. It never received an official English release.
 
-### Dirge of Cerberus
+#### Dirge of Cerberus
 
 **Dirge of Cerberus: Final Fantasy VII** (2006, PlayStation 2) is a third-person shooter that focuses on Vincent Valentine in the years after Advent Children. It deals with the remnants of the Deepground project and has a more action-oriented style than the rest of the series.
 
