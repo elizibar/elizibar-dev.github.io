@@ -16,13 +16,13 @@ I'm not sure exactly when it was that I first played F.E.A.R. It had to be somet
 
 While SHOGO leaned heavy into its anime aesthetic, F.E.A.R. went a different direction, drawing inspiration from that era of Japanese horror films. Alma very directly takes inspiration from Sadako (Ringu) with other films like Ju-On: The Grudge, Dark Water, and Kairo/Pulse filling in mood and jump scare takes.
 
-These was nothing quite like F.E.A.R. before it. Sure, Doom or Quake could cause a jump scare, and Half-Life had really leaned into environment story-telling, but none of them could match the creepy malevonce of F.E.A.R. combined with frantic action.
+These was nothing quite like F.E.A.R. before it. Sure, Doom or Quake could cause a jump scare, and Half-Life had really leaned into environment story-telling, but none of them could match the creepy malevolence of F.E.A.R. combined with frantic action.
 
-It was the scariest game I'd ever played at the same, and the creepiest. The stuff that happens to Alma leading up to the events of the game are beyond horrible, and as the Point Man unraveling the mystery one layer at a time, things only seem to grow ever-worse as you try to save the world from a very personal horror.
+It was the scariest game I'd ever played at the time, and the creepiest. The stuff that happens to Alma leading up to the events of the game are beyond horrible, and as the Point Man unraveling the mystery one layer at a time, things only seem to grow ever-worse as you try to save the world from a very personal horror.
 
 The only part of the game that can be described as weak is the final segment, fighting ghostly apparitions that are leaking into the real world. It's just not compelling, but everything up to it is solid.
 
-The enemies are pretty smart, and know how to flank the player. They make some use of teamwork, in a way that Half-Life started, but here it was perfected. You're never quite sure what they're going to do. Which is shocking in a world where enemies tended to dumbly rush at the player with no subtelty.
+The enemies are pretty smart, and know how to flank the player. They make some use of teamwork, in a way that Half-Life started, but here it was perfected. You're never quite sure what they're going to do. Which is shocking in a world where enemies tended to dumbly rush at the player with no subtlety.
 
 Each part of the game can be defined either as a Story segment, where you get glimpses of Alma or other supernatural events, or as an Action segment, filled with some of the most satisfying shooting action ever put into a game. The weapons are fun, and maybe a second weak point of the game is that by default your arsenal is limited, so you may not get to use the fun weapons like the Nail Gun or the Railgun as much as you might have otherwise enjoyed. Even then, doing something like taking the basic pistols, hitting slo-mo, and pretending you're in a John Woo film feels real good. The only thing missing are some pigeons.
 
