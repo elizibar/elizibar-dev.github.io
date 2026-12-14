@@ -6,27 +6,29 @@ permalink: /yearoffinalfantasy/ff12series/
 
 # Final Fantasy XII Series
 
-*Final Fantasy XII* (2006) is the twelfth mainline entry in the series. It was developed by Square Enix for the PlayStation 2 and is set in the world of Ivalice. The game follows Vaan, Ashe, Basch, Balthier, Fran, and Penelo as they become entangled in the political and military struggles between the empires of Archadia and Rozarria, as well as the deeper history of the Occuria and the nethicite. It is known for its open exploration, the gambit system for party AI, and a more political, less purely personal story than many earlier entries.
+The 12th numbered entry into the Final Fantasy series, *Final Fantasy XII* (2006) followed up on the MMO *Final Fantasy XI* by trying to bring some of the ideas of the MMO world into a single player experience and is the game that brought the unique "Gambit" system to players. Set in Ivalice, the game is tied by setting into the larger Ivalice Alliance project with Final Fantasy Tactics and related games.
 
 ### Ivalice Alliance
 
-Final Fantasy XII is part of the broader *Ivalice Alliance*, a collection of games set in the shared world of Ivalice. Other titles in the Alliance include *Final Fantasy Tactics: The War of the Lions*, *Final Fantasy Tactics A2: Grimoire of the Rift*, and *Final Fantasy XII: Revenant Wings*. While the games are not always direct sequels to one another, they share setting, races, and thematic elements.
+As part of the broader *Ivalice Alliance* series, Final Fantasy XII brings more politically oriented themes to the Final Fantasy series. While there are personal arcs that characters go through, they're less of a focus than juggling the political situation the Archadian Empire and all of its neighbors.
+
+The Ivalice Alliance includes FF12 and its spin-off Revenant Wings along with the Final Fantasy Tactics and Tactice Advance games.
 
 ### Final Fantasy XII: Revenant Wings
 
-*Final Fantasy XII: Revenant Wings* (2007, Nintendo DS) is a real-time strategy RPG sequel set one year after the events of Final Fantasy XII. It follows Vaan and Penelo as sky pirates and introduces the floating continent of Lemurés along with the aegyl race. The tone is lighter than the original game, and the gameplay shifts to a more tactical, real-time style with controllable summons. It was the first title explicitly announced as part of the Ivalice Alliance.
+*Final Fantasy XII: Revenant Wings* (2007) is the sequel to Final Fantasy XII and is a real-time strategy game. It is set a year after the original game's storyline and follows many of the same characters as they are introduced to a new region of the world.
+
+This was the first game officially branded to be part of the Ivalice Alliance.
 
 ### International Zodiac Job System and The Zodiac Age
 
-In 2007 Square Enix released *Final Fantasy XII International Zodiac Job System* in Japan. This version replaced the original single license board with twelve job-specific boards, added a speed-up option, new equipment, and other adjustments. It significantly changed how players approach character builds and party composition.
+In 2007 Square Enix released *Final Fantasy XII International Zodiac Job System* in Japan. This releases overhauled the ability leveling system (called the "License Board") by replacing character-specific progression with one that allowed the License Board system to emulate the Job or Class systems seen in earlier Final Fantasy games. It also added the ability to speed-up gameplay, added new equipment, and made other adjustments to the game.
 
-*Final Fantasy XII: The Zodiac Age* (2017) is a high-definition remaster based on the International Zodiac Job System version. It brought the job system and other improvements to Western audiences for the first time, along with updated visuals, a remastered soundtrack, and quality-of-life features. It is widely regarded as the definitive way to play the game.
+*Final Fantasy XII: The Zodiac Age* (2017) is an HD remaster based on the International Zodiac Job System version. It brought the mechanics and improvements of the International Zodiac Job System version to the North American market for the first time along with updated visuals, a remastered soundtrack, and quality-of-life features. It feels like the definitive and intended way to play the game.
 
 ### Reception
 
-Reception for the original Final Fantasy XII was strong but somewhat divided. Many praised the world, music, and systems, while others found the main characters less compelling or the gambit system too automated. The Zodiac Age version has been received more consistently positively, with the job system and quality-of-life improvements addressing several common complaints about the original release.
-
-There is little extended narrative media beyond the games themselves. The series stays focused on the core titles and their place within the larger Ivalice setting.
+Reception for the original Final Fantasy XII was mixed, divided, and controversial. While there's a lot of love for the world, music, and some of the cast like Fran or Balthier the primary protagonists (Vaan and Penelo) didn't get the same level of love. The Gambit system was also a focus of criticism. I remember seeing a Penny Arcade strip from the time making fun of it by describing how the game played itself. And to be fair, my own personal reaction at the time found the Gambit system to be weird, but once I started to understand how the system worked it really grew on me.
 
 # Games
 
