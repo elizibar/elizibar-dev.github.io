@@ -13,13 +13,19 @@ permalink: /yearoffinalfantasy/ff7lo/
 
 ### Verdict
 
-Last Order is a retelling of the core cutscenes from Final Fantasy VII, and it succeeds at doing that one thing, but as a standalone bit of media it doesn't stand up. There's no real "story" here, just the middle of a story. I really liked how badass it made Zack look.
+*Last Order* is a retelling of the core cutscenes from Final Fantasy VII. It succeeds at covering both ends of the Nibelheim Incident, focusing on Zack and Cloud as they deal with betrayal and then mount an escape. It's the key moment of the FF7 story that sends everything spiraling out of control.
 
-I couldn't actually remember how I felt about it before, so I went in with minimal expectations and came out feeling pretty good. I think this is only really good for people who are fans of FF7. As a stand-alone story it doesn't have much going for it.
+That makes it a prequel to Final Fantasy VII, and as far as I can tell is the first Final Fantasy prequel released in the United State. Crisis Core would come out a couple years later, and includes a playable version of these events.
 
-There are two pieces to this story: the Nibelheim reactor where Sephiroth goes nuts, and Zack's escape from Nibelheim. Both are effectively climaxes to a story that we're not really told, and the ending of both sequences is good. It really feels like we needed more of a framing story to bring context. The story cuts back and forth between two different plot threads, which makes it confusing for those who don't already know the story.
+Last Order succeeds at one thing: being a prequel. As a strandalone bit of media it doesn't really hold up.
 
-I don't know that I really feel the need to watch this again.
+The story cuts back and forth between two time periods. There's little context given for what's happening or who the characters are. Going into a watch of Last Order without already knowing what's up with the Nibelheim Incident seems like it would be confusing. Maybe it's made worse by the fact there's no real story here, this is just one piece of the story.
+
+I really liked how badass it made Zack look. As a SOLDIER operative, he's supposed to be a beast and Zack lives up to that expectation, fighting his way from Nibelheim to Midgar.
+
+I couldn't remember how I felt about Last Order from the first (and only other) time I watched it, years ago, so I went into this watch with minimal expectations and came out feeling pretty good about the action sequences.
+
+It's a solid piece of animation, but I think that to really appreciate it you'll need to already be amiliar with the story of Final Fantasy VII.
 
 ### YouTube Links
 
