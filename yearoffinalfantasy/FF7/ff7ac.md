@@ -19,7 +19,7 @@ There is a lot of great action. Almost right from the beginning the Remnants are
 
 Plot-wise we do spend a few moments near the start being introduced to Geostigma, we also soon meet the new character of Denzel. One early moment I like, because it does a lot of lifting to explain why most of the cast isn't present is a phone message from Barret explaining that he's just struck oil. It tells you why Marlene (his adopted daughter) is staying with Tifa, and reminds us that everyone has their own lives to live. Later on when the rest of the cast does show up, it's pretty much out of the blue, and does feel a bit like they showed up just because for the most part they're expected to make an appearance in the sequel.
 
-The CGI still looks pretty good. Realistic looking CGI can age badly, but this holds up pretty well. I was impressed with the hair physics, and the way things like Vincent's coat flow so smoothly. Good graphics help make the fight coordination pop even more than they already do.
+The CGI still looks pretty good. Realistic looking CGI can age badly, but this holds up. I was impressed with the hair physics, and the way things like Vincent's coat flow so smoothly. Good graphics help make the fight coordination pop even more than they already do.
 
 Once Advent Children really hits its stride, around the Church fight it starts rolling fast until the last half of the film turns into one extended fight sequence. It's a little exhaustion in the same way John Wick 4 is exhausting.
 
