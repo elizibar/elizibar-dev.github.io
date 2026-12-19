@@ -13,11 +13,13 @@ permalink: /yearoffinalfantasy/ff7denzel/
 
 ### Verdict
 
-I wasn't quite sure where this was going at first, but once it started developing I thought it was a charming and thoughtful way to bridge the story between FF7 and Advent Children. The story is tragic, but hopeful. I didn't know what to expect and left charmed by it.
+*Episode: Denzel* feels like a weird thing to exist. It's a CGI animated film, but it isn't full of blockbuster action like Advent Children and it's not telling a core part of the story of Final Fantasy VII like Last Order does. In the first couple minutes I was a little bored and confused. Things started to click, and I saw where we were going.
 
-Really feels like it's a key part of the Advent Children story, and it's weird that it's not more prominent. The whole beginning sequence, between the plate drop and Meteor, was rough to watch, but the ending when Tseng reveals who was helping to take care of Denzel after the plate drop was the moment that tied the entire experience together.
+Episode: Dezel bridges the story between the end of FF7 and the start of Advent Children. It's a mistake to treat it as a standalone piece of media, it's a companion piece to the two stories that bookend it on either side. The story of Denzel there in the middle is tragic, but hopeful. I didn't know what to expect, and I left the viewing feeling charmed by it.
 
-Provides important context for Advent Children.
+Denzel, a character first introduced in Advent Children, tells his story to Tseng, formerly of Shinra, now leading his own group. It starts with some of the key moments of FF7 and shows the plight of the normal people during and in the aftermath of Sephiroth's evil plan. It was a rough watch. But the ending put a great twist on the story that really tied it together, and made it feel like a natural part of the overall larger story..
+
+I kind of liked it, and if I ever watch Advent Children again, I'll plan to watch this short film again.
 
 ### YouTube Links
 
