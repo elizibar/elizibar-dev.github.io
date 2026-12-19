@@ -6,16 +6,16 @@ permalink: /yearoffinalfantasy/ff16series/
 
 # Final Fantasy XVI Series
 
-*Final Fantasy XVI* is the sixteenth mainline entry in the Final Fantasy series. It is a pure action RPG set in the world of Valisthea, a land divided between nations that rely on massive Mothercrystals for magic while the Blight slowly consumes everything. The story follows Clive Rosfield as he becomes entangled in the struggles of Dominants (people who host powerful Eikons) and the larger forces shaping their world.
+The *Final Fantasy XVI* game experience consists of the base game and two DLCs. A long running series can be hard to keep fresh, and Square Enix took a chance by transitioning the 16th entry of the series into a pure action experience.
 
-The game launched as a PlayStation 5 exclusive on June 22, 2023. Two story DLC expansions followed on PS5:
+FF16 is set in the world of Valisthea, a land divided between nations that draw upon massive Mothercrystals for the convenience of their society. A magical blight slowly consumes the land, eating around the edges, bringing the world closer to ruin every day. The story follows Clive Rosfield from his youth through the struggles of the Eikon powered Dominants. The world and story are dark and presented in a serious manner, lending gravitas to the whole experience. 
 
-- **Echoes of the Fallen** - December 7/8, 2023
+The game launched as a PlayStation 5 exclusive on June 22, 2023 though we played the Steam release. Two story DLC expansions were soon released.
+
+- **Echoes of the Fallen** - December 7, 2023
 - **The Rising Tide** - April 18, 2024 (features the Eikon Leviathan)
 
-A PC version arrived on Steam and the Epic Games Store on September 17, 2024. Both a standard edition and a Complete Edition (base game + both DLC) were available at launch. The game later reached Xbox Series X|S and Xbox PC (Microsoft Store) on June 8, 2025, again offered as both standard and Complete editions, with Xbox Play Anywhere support.
-
-At present there is little extended narrative media beyond the base game and its two story DLCs.
+Final Fantasy XVI was ported to PC in September 2024 and is available via the Steam and Epic Games stores. In June 2025, FF16 was ported to the Xbox Series X and Series S and also again to PC through the Microsoft Store.
 
 # Games
 
