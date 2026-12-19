@@ -9,11 +9,13 @@ permalink: /yearoffinalfantasy/ff7gbike/
 **System**: Android / iOS  
 **Release Date**: October 30, 2014  
 **Related Sub-Series**: [Final Fantasy VII Series](/yearoffinalfantasy/ff7series/)  
-**Date Played**:  
+**Date Played**: Unplayable  
 
 ### Verdict
 
-Japan-only free-to-play mobile racing game based on the original FF7 bike minigame. Servers shut down on December 15, 2015. APKs still exist but the game requires its online servers and stops at the title screen. No working offline version or private server is available. Unplayable.
+*Final Fantasy VII G-Bike* was a free to play racing game that ported the bike minigame from Final Fantasy VII to modern mobile platforms. The game was short lived, staying live for about a year. Downloadable APKs are available on websites that preserve Android packages, but they are unplayable. The game requires its online servers and stops at the title screen.
+
+As far as I can tell there is no working offline version or private server infrastructure for it, making this another unplayable, lost Square Enix mobile title. It's a shame, the screenshots I've seen make it look pretty cool, and having just played FF7 Snowboarding where I wondered why that never made it to Android the fate of this game seems especially poignant.
 
 ### YouTube Links
 
