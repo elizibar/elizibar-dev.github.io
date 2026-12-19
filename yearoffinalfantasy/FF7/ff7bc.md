@@ -13,13 +13,21 @@ permalink: /yearoffinalfantasy/ff7bc/
 
 ### Verdict
 
-It seems neat, but since it was Japanese I couldn't really understand what was going on, and the combat seemed odd and I wasn't good at it. The combat was rough. Weirdly real-time, and very positional - it seemed hard to pick up. I didn't like it.
+I really like the idea of *Before Crisis*. A prequel to Final Fantasy 7 that gets to explore the conflict between the Turks and AVALANCHE sounds like exactly the kind of game I want to play.
 
-Not really a recommendation, unless you can read Japanese. I'm sure the fan remakes are probably a better experience. Dude, we got bodied by the first enemy in the game. I will forever remember how much I sucked at this.
+I think the version I had was the free demo release. It seems neat. Unfortunately for me, everything was in Japanese and I don't read (or speak) Japanese.
 
-Seems like normal Final Fantasy turn-based or ATB combat would've been a better fit for mobile. Between this and The After Years, that mid-2000s mobile FF experience seems lacklustre. I know the story because of Ever Crisis, so I know it gets pretty good and crazy.
+We got through some plot, and it was evident enough that the evil forces of AVALANCHE are out there busy doing evil things and only we, some n00b Turks can stop them.
 
-It took me longer to get this up and running than the amount of time we spent playing it.
+Once we got into combat, things went sideways. Combat is weirdly real time, it's quite positional, and I couldn't quite figure out how to actually time things correctly. Needless to say, I didn't like it, but probably because we didn't get past the first fight really. I needed a Gaming Journalist difficulty setting, and there wasn't one available.
+
+Maybe if I were able to better read the preamble and tutorial material, I'd have been able to get somewhere in the game, but the experience felt inscrutable.
+
+Seems like normal Final Fantasy turn based or ATB combat would've been a great fit for mobile. (Heck Square Enix ported the first 6 Final Fantasy games to feature phones.) When I think of this one, and I think of The After Years I get a poor impression of Square Enix's original mobile efforts at this time. Lackluster.
+
+I spent more time getting this game up and running than I did actually playing it.
+
+Fortunately we got the plot from Ever Crisis, right before they shut it down, and there are a number of fan projects trying to remake Before Crisis. Maybe we'll try some of those fan projects out one day!
 
 ### YouTube Links
 
