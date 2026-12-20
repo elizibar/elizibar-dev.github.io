@@ -13,18 +13,15 @@ permalink: /yearoffinalfantasy/ff7docle/
 
 ### Verdict
 
-This does a good job of capturing the Dirge of Cerberus experience on a cell phone, and I am frankly astounded at just how many polygons a mid-2000's feature phone was capable of pushing. The game was moving at least as many polygons onto the screen as a PS1 game, maybe a little more, and maintained a solid framerate throughout.
+The increasingly longly-named Final Fantasy VII spin-offs might just have reached its naming peak with *Dirge of Cerberus Lost Episode: Final Fantasy VII*. It's a mouthful, and you know, the series is inconsistent about where it puts the colons in these titles.
 
-Unfortunately the controls feel more than merely clunky.  I had a lot of trouble just getting Vincent to face the direction enemies were coming at.  It had me wishing for something more like a rail shooter to simplify the control scheme.
+Lost Episode, as I'm going to refer to it, does a good job of capturing and translating the Dirge of Cerberus gaming experience onto a feature phone. I'm frankly astounded at just how many polygons a mid-2000's feature phone was capable of pushing. The game looked like it was moving about as much on the screen as PS1-era game, maybe even a little more, and it maintained a solid framerate throughout our brief gameplay experience.
 
-Emulation wasn't perfect, sound was glitchy at the start, but improved once gameplay got going.  Felt like it could be an interesting experience, except we didn't get through the first stage because I could not get a handle on the controls.
+The controls are still pretty clunky. If Dirge of Cerberus was like steering a tank, Lost Episode was like steering a tank with a tread that jammed sometimes. It had me wishing for a rail shooter experience. In fact one part right near the beginning was like a rail shooter, and I enjoyed that part of it. But once we got out of that and into the main game, the controls had me at their mercy and I got absolutely REKT. Yeah we didn't even finish the first stage, that's how rough I found it.
 
-**Original Verdict** (9/13/26):  
-Unfortunately we can't get the game running at all on the Japanese cellphone emulator I have available to me, so we must need more development and maybe we can review this game later.
+The emulation we used wasn't perfect. Sound was glitchy, or maybe that's just the way the helicopter blades were intended to sound, but it wasn't good. Things got better once gameplay got going and the helicopter noise went away. Amazingly they also managed to pack voice acting onto a pre-iPhone, pre-Android cell phone game.
 
-Update 10/7/26:  We got this working, it's not great but runs.  We'll play it soon.
-
-Update 11/1/26:  Played on stream.  Verdict update forthcoming.
+It seemed like this should have been an interesting experience, but I just couldn't get past the controls and get into the gameplay to find out.
 
 ### YouTube Links
 
