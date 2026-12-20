@@ -9,7 +9,7 @@ permalink: /yearoffinalfantasy/ff7deardestiny/
 **System**:  Book  
 **Release Date**:  (Not Yet In English)  
 **Related Sub-Series**  Final Fantasy VII  
-**Date Played**:    
+**Date Played**:  Not played yet, this is a stub page.   
 
 ### Verdict
 
@@ -19,3 +19,6 @@ permalink: /yearoffinalfantasy/ff7deardestiny/
 ### Order
 **Previous Game**:  [template](/yearoffinalfantasy/ff7template/)
 **Next Game**:  [template](/yearoffinalfantasy/ff7template/)
+
+### Links
+- [Official Square Enix Page for Dear Destiny](https://na.store.square-enix-games.com/final-fantasy-vii-rebirth_-dear-destiny)
