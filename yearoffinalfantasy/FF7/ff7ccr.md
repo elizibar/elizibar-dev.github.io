@@ -23,7 +23,7 @@ The game starts out with Wutai and progresses into some strange conspiracy terri
 
 I got to see Square Enix taking a first stab at creating an action RPG. (Yes, I know The Bouncer exists, but that's a different sort of action game.) Playing this after Final Fantasy XVI was like seeing the unworked modeling clay that would eventually be shaped into a tight action game by succeeding artists.
 
-I already knew the story either from exposure to the Nibelheim Incident in the course of Final Fantasy VII or from our playthrough of Ever Crisis. The big beats weren't a surprise, but experiencing it here exposed Ever Crisis's version of events as the Cliff Notes version of the story. Everything was better here. The voice work for the major characters was strong, it carried them and their feelings, and elevated the story to a place that the Ever Crisis version never reached. Some of the writing is silly or even a bit crige, but it's an earnest sort of cringe, the kind that shows investment by the creative team into their game. By the end, I was let harrowed and satisfied. Or to put it another way, that final stretch when Zack is powering through hordes of enemies and the DMW / memory roulette mechanic fires off just the right ability at the right moment in the battle, it tied it all together and I not only got the vision of the game, but I also got a little emotional once it was all over.
+I already knew the story either from exposure to the Nibelheim Incident in the course of Final Fantasy VII or from our playthrough of Ever Crisis. The big beats weren't a surprise, but experiencing it here exposed Ever Crisis's version of events as the Cliff Notes version of the story. Everything was better here. The voice work for the major characters was strong, it carried them and their feelings, and elevated the story to a place that the Ever Crisis version never reached. Some of the writing is silly or even a bit cringe, but it's an earnest sort of cringe, the kind that shows investment by the creative team into their game. By the end, I was left harrowed and satisfied. Or to put it another way, that final stretch when Zack is powering through hordes of enemies and the DMW / memory roulette mechanic fires off just the right ability at the right moment in the battle, it tied it all together and I not only got the vision of the game, but I also got a little emotional once it was all over.
 
 Every part of the presentation is strong. The soundtrack has some great music on it. For example the main title theme was engaging, and when I went looking for the "full" version of it, I found that no, there's just the one version of it that lasts for less than a minute. The graphics in this remastered version look good, whether talking about the character models or the cool effects during combat. All in all it's a pleasing aesthetic package.
 
@@ -50,7 +50,7 @@ One other technical gripe I had: the ending sequence is HDCP protected. That mea
 
 | [![Screenshot](/assets/images/FF/FF7CC/20260920111651_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7CC/20260920111651_1.jpg) |
 | :---: |
-| *Good atmosphere on the streets.* |
+| *Steets feel lived in.* |
 
 | [![Screenshot](/assets/images/FF/FF7CC/20260920111854_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7CC/20260920111854_1.jpg) |
 | :---: |
@@ -58,7 +58,7 @@ One other technical gripe I had: the ending sequence is HDCP protected. That mea
 
 | [![Screenshot](/assets/images/FF/FF7CC/20260920112138_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7CC/20260920112138_1.jpg) |
 | :---: |
-| *Good atmosphere on the streets.* |
+| *Great Posters.* |
 
 | [![Screenshot](/assets/images/FF/FF7CC/20260920112354_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7CC/20260920112354_1.jpg) |
 | :---: |
