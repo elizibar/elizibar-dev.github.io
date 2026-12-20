@@ -8,7 +8,7 @@ permalink: /yearoffinalfantasy/ff7deardestiny/
 
 **System**:  Book  
 **Release Date**:  (Not Yet In English)  
-**Related Sub-Series**  Final Fantasy VII  
+**Related Sub-Series**: [Final Fantasy VII Series](/yearoffinalfantasy/ff7series/)  
 **Date Played**:  Not played yet, this is a stub page.   
 
 ### Verdict
