@@ -18,17 +18,27 @@ permalink: /yearoffinalfantasy/ff7doc/
 
 ### Verdict
 
-My feelings for this game swung around a lot while playing it. Overall I came out disappointed, mostly because so much of it just did not feel good to play.
+*Dirge of Cerberus: Final Fantasy VII* is a sequel to Final Fantasy VII, taking place after the events of Advent Children. One day, the world starts to suffer attacks from a forgotten Shinra military project, the Deepground SOLDIERS, led by the elite Tsviet unit. Only Vincent Valentine is there to stop them.
 
-The dialogue is by and large awful. Large stretches of the plot do not make much sense either. Where exactly did President Shinra get the money and super-technology to field a whole army of mako/Jenova-altered supersoldiers with vehicles and weapons that never showed up in the original Final Fantasy VII? The story is ludicrous on its face: a dead villain from VII somehow survives, and Shinra quietly built a massive black-ops army that the original game never hinted at. There are a million cutscenes, most of them filled with dialogue that is neither fun nor interesting. If Vincent had not been voiced by Spike Spiegel’s VA I might have skipped them entirely.
+Unlike other games in the Compilation of Final Fantasy VII, Dirge of Ceberus is a third person shooter. It makes in-character sense for the game to be a shooter, Vincent has a gun, he should be blasting people. Unfortunately the game falls a bit flat on the action due to the clumsy controls. I kept wishing that the game had an auto-target feature and more mobility for Vincent, like you see in the cutscenes of all the games here he moves around with nightmarish speed and fluidity.
 
-As a shooter it does not feel good. Aiming is a pain. The longer I played, the more it felt like the game should have just used a lock-on system so mobility could matter more. Vincent slides, leaps, and glides through cutscenes, then plays like a tank in actual gameplay. The controls stay clunky the whole way. Compared to a normal JRPG experience, this is a poor shooter, and there is not enough story juice for a Final Fantasy fan to really bite into.
+The story takes Vincent across the world, from Kalm Town to Nibelheim and then to deep underground Midgar. The Tsviets attack cities across the world, kidnapping people, and returnign them to their secret lair for reasons that grow increasingly dire the more we learn about them. And Vincent explores his own past and learns more about what the being that is fused into his body.
 
-Things did improve late. Once I reached the final area, started using the SUPER GUN, and the pace picked up, the game suddenly felt faster and flowed a lot better. Difficulty itself was mostly fine; aside from the Rosso fight it never felt frustratingly hard even when I died a few times. The soundtrack slapped, though the constant loading screens undercut the momentum.
+It should be pretty compelling stuff. The unfortunate truth is that the execution is anything but compelling. The dialog is trite and usually awful. Sometimes the cutscenes never seemed to end, not only are individual cutscenes long, but they keep just starting new scenes one after another. It's tiresome. If Vincent hadn't been voiced by Spike Spiegel's VA I might have just started skipping them entirely.
 
-I will not replay this. Thank goodness there are no Steam achievements for a PS2 game, because that is the only thing that might have pushed me into the optional special missions and collectible hunting. We did grab enough of the collectibles on this playthrough to unlock the secret ending, so at least we got to see Gackt show up as "G" for thirty seconds. That was cool.
+Even going back to the foundation of the plot, stuff just doesn't make a lot of sense. While Shinra was the planet's only military superpower, where did President Shinra get the money and super-technology to field a whole army of mako/Jenova-altered supersoldiers with vehicles and weapons that are completely unlike the vehicle designs in FF7.
 
-Expectations going in were middling. The game mostly failed to meet them.
+I probably wouldn't nitpick it so much if the game had just been ore fun to play. It didn't feel good, it didn't inspire joy. Aiming is a pain. The longer I played the less I liked it.
+
+Thing did improve late in the game. The final area gave me access to a SUPER GUN and the pace picked up, it started to play faster, it flowed better. Difficulty was mostly fine, and aside from a boss fight and maybe one or two areas it never felt frustrating.
+
+There are collectibles in the game, and we picked up enough on this playthrough that we were able to unlock the secret ending and get one last cutscene showing Gackt show up as G/Genesis, book-ending the FF7 story.
+
+We also sampled one of the special bonus missions, and I didn't enjoy that time at all.
+
+I knew the game's reputation going into this, and I had some low expectations, and "low" is exactly what this felt like. It wasn't a compelling story, it didn't have compelling gameplay.
+
+I don't see myself ever revisiting Dirge of Cerberus.
 
 ### YouTube Links
 
