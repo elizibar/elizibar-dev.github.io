@@ -13,23 +13,33 @@ permalink: /yearoffinalfantasy/ff7evercrisis/
 
 ### Verdict
 
-I enjoyed Ever Crisis. It was neat being able to play it on my phone as well as a computer, and it has great art direction. On the positive side it was pretty and did a good job of delivering the cliff notes versions of Final Fantasy VII storylines. On the negative side, when someone invented the phrase "dark patterns" they were talking about this kind of design. Everything about it is meant to compulsively drive engagement toward spending money.
+*Final Fantasy VII Ever Crisis* is the first gacha style game I've ever (knowingly?) played. We were originally going to play some of the older cellphone titles like the demo version of Before Crisis but around that time Square Enix announced the closure of Ever Crisis, so I had to jump on that.
 
-I'd never played a gacha game before, so I wasn't sure what to expect going in. I got a somewhat simplistic combat engine and a quite deep character-building system with dozens of interacting pathways toward synergizing the character. The game is being shut down, so a recommendation around playing it seems moot. It was a nice way to sample FF7 stories I'd yet to experience, like Crisis Core.
+First off, I have to say, it was neat to be able to play the game on both PC and my cellphone. When I went on a trip during the middle of the run, I was able to grind the game on my cellphone which was a neat and liberating experience. It makes me wish more titles were fully cross-platform in that way, though knowing the videogame industry they'd find a way to turn it into a predatory wealth extraction process.
 
-One thing that stood out as real strange was the Advent Children section. We basically just watched Advent Children in the game, interrupted with a short combat segment. Most of the rest of the game had in-engine cutscenes, so that part felt different.
+As I mentioned, I've never played a gacha game before, so I wasn't really sure what to expect going into Ever Crisis. I found a simplistic combat engine paired with a deep character-building system which just kept revealing more and more layers of synergy. I started just after the shutdown, so I doubt the vast amount of resources being shoveled in my direction was typical for most of the game's lifetime. Experiencing it this way helped keep the grind down because I didn't always have to wait for days to pass to get more resources to do the things I wanted, I could just throw more energy potions at my team and keep going.
 
-The writing in the First Soldier chapters was heinous. Those characters did not start out likable and didn't get likable until near the end of the first half of the First Soldier story. I really liked how each system I engaged with - Events, Guilds, the Dungeons - helped power up characters in different ways. The First Soldier chapters seemed to be new content, and they did feel subpar compared to the other stories.
+Ever Crisis aimed to tell the entire story of the Compilation of Final Fantasy VII, starting with the original FF7, and expanding out to include prequel and sequel material. It has its own original story as well, the First Soldier section of the game, which I've seen attributed to originally being the story mode of The First Soldier cellphone game.
 
-It was more fun than Dirge of Cerberus, but not as fun as Final Fantasy VII itself. For me it was a novel experience, and since I don't know that I'll play another gacha game, it's going to remain rather unique.
+t told the story with varying degrees of success. The Ever Crisis version of Final Fantasy VII and Crisis Core were the cliff notes versions. We'd just played FF7, so that was fresh in memory, but this was the first I'd seen of the Crisis Core story. As the game wound down, they also published out a story arc based on Before Crisis. Getting to experience these stories in this way was neat, but it's no substitute for the real versions.
+One thing that stood out as real strange was the Advent Children section. Rather than building out some cutscenes and interspersing them with combat, the game just played the movie for us and cut combat into it. I was afraid to stream those cutscenes for fear of a copyright strike from the film studio side of the universe.
+The wholly new material, in the two The First Soldier chapters, was interesting in the exploration and depth it provided to the backstory of the FF7 universe. The first part explores the aftermath of one of Shinra's invasions, with them setting up a Mako reactor. The second part sends the cast to a lost city in Wutai. Both are great explorations of the world. Unfortunately for me, I didn't enjoy a lot of this writing. It got better the longer it went, but I didn't initially find the cast of characters endearing and it felt a little too silly. Towards the end, seeing the change in Sephiroth really helped to put his character in perspective, which I did like.
 
-The soundtrack borrowed its themes from FF7 and had some killer remixes of those tunes. Art design was superb. I liked all the different outfits you could pick for characters, like a Marching Band style look for Cait Sith or Tifa wearing clothes modeled after her martial arts mentor.
+The soudntrack borrowed heavily from Final Fantasy VII, which doesn't seem like a surprise. It had some great remixes and was a jam.
 
-I played after the big end-of-life party started, so the game just gave me tons of resources to push on through. Most of it was pretty easy with some grinding of various resources, but a few fights like B100 of the battle tower presented challenges that I had to step back and plan out instead of just taking the auto-equip's choices.
+The art design was superb. I liked all the different outfits you could pick for characters, like a Marching Band style look for Cait Sith or Tifa wearing clothes modeled after her martial arts mentor.
 
-It tells the story of most Final Fantasy VII related media prior to the Remake project - the original game, Crisis Core, Dirge of Cerberus, and more. No, I would never start over in a gacha style game. That's like deciding to work an extra job, unpaid, all over again instead of playing a game for fun.
+The user interface was a mess. I think at various points I was five or six submenus deep, and it was easy to get lost. It also wasn't always clear just what the purpose of a given area in the game's system was.
 
-The achievements seemed reasonable. The grinding was always toward a purpose, and it was always within reach, and on a day to day basis it didn't take up too much time. The achievements were like being incentivized to visit an art museum daily.
+The achievements seemed reasonable. I managed to get through them all by shutdown. And since I liked so much of the character and equipment art, logging in to pursue these achievements felt as though I were being incentived to make a quick visit to an art museum every day.
+
+Grinding in the game always felt purposeful, and the next goal was always within reach. On a day to day basis, I was able to check in, get the essentials done, and then move on without spending a lot of time unless I just felt like playing it.
+
+I think at the final analysis of this Final Fantasy, my experience with it was different than the norm because of when I played it, but it was also mostly a real fun experience. I accumulated tons of neat gear, powered it up, and creafted party compositions to tackle the sometimes difficult or tricky combat encounters.
+
+It's really a shame Square Enix shut the game down, but I keep seeing people talking about private servers or server emulators so hopefully one day this will be back.
+
+Also for myself, I find it highly amusing that as soon as they ported Before Crisis into Ever Crisis, Square Enix went and announced the shutdown of Ever Crisis. It's like Square Enix is trying to keep people from experiencing the Before Crisis story. They've buried Before Crisis, they won't port it forward to newer systems, they won't remake it, and now they've shutdown a retelling of it. It's crazy.
 
 ### YouTube Links
 
