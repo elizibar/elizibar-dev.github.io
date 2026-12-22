@@ -74,27 +74,27 @@ Also for myself, I find it highly amusing that as soon as they ported Before Cri
 | :---: |
 | *This Cait Sith outfit is amazing.  I love it.* |
 
-| [![Screenshot](/assets/images/FF/FF7EC/20260721223005_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260712140545_1.jpg) |
+| [![Screenshot](/assets/images/FF/FF7EC/20260721223005_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260721223005_1.jpg) |
 | :---: |
 | *Sephiroth strikes again.* |
 
-| [![Screenshot](/assets/images/FF/FF7EC/20260721225916_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260712140545_1.jpg) |
+| [![Screenshot](/assets/images/FF/FF7EC/20260721225916_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260721225916_1.jpg) |
 | :---: |
 | *I wonder who could have done this.* |
 
-| [![Screenshot](/assets/images/FF/FF7EC/20260722214512_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260712140545_1.jpg) |
+| [![Screenshot](/assets/images/FF/FF7EC/20260722214512_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260722214512_1.jpg) |
 | :---: |
 | *I wonder who could have done this other thing.* |
 
-| [![Screenshot](/assets/images/FF/FF7EC/20260726213659_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260712140545_1.jpg) |
+| [![Screenshot](/assets/images/FF/FF7EC/20260726213659_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260726213659_1.jpg) |
 | :---: |
 | *There ain't no gettin' off this train!* |
 
-| [![Screenshot](/assets/images/FF/FF7EC/20260815233648_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260712140545_1.jpg) |
+| [![Screenshot](/assets/images/FF/FF7EC/20260815233648_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260815233648_1.jpg) |
 | :---: |
 | *Felt real weird to have to get a strat just for this one boss fight.* |
 
-| [![Screenshot](/assets/images/FF/FF7EC/20260817223846_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260712140545_1.jpg) |
+| [![Screenshot](/assets/images/FF/FF7EC/20260817223846_1.jpg){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}](/assets/images/FF/FF7EC/20260817223846_1.jpg) |
 | :---: |
 | *This game is full of fun outfits.* |
 
