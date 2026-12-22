@@ -12,13 +12,13 @@ Originally released for the Sony Playstation, Final Fantasy IX was later ported 
 
 ### Tetra Master
 
-Similar to FF8 with Triple Triad, Final Fantasy IX introduced its own card game called Triple Triad. It saw an online version released in 2002 (*Tetra Master From Final Fantasy XI*) as a free to play multiplayer card game. This multiplayer release was part of Square Enix's PlayOnline service until it was shut down in 2010.
+Similar to FF8 with Triple Triad, Final Fantasy IX introduced its own card game called Tetra Master. It saw an online version released in 2002 (*Tetra Master From Final Fantasy XI*) as a free to play multiplayer card game. This multiplayer release was part of Square Enix's PlayOnline service until it was shut down in 2010.
 
 ### Other Media
 
 In 2025 a Japan-only picture-book was released that shows Vivi's life with his adoptive grandfather Quan. It was titled *Final Fantasy IX Picture: Vivi and Grandpa's Memories for the Sky* and later brought to other markets.
 
-There has been an animated series based on FF9 in the works for many years. It's current title is *Final Fantasy IX: The Black Mages' Legacy* and is meant to be a children's cartoon which follows Vivi's children as they go on adventures. The show has had a troubled development, and at least one production company has gone out of business while working on it.
+There has been an animated series based on FF9 in the works for many years. Its current title is *Final Fantasy IX: The Black Mage's Legacy* and is meant to be a children's cartoon which follows Vivi's children as they go on adventures. The show has had a troubled development, and at least one production company has gone out of business while working on it.
 
 # Games
 
