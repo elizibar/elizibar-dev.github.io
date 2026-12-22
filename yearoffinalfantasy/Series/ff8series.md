@@ -26,7 +26,7 @@ As said up at the top, Final Fantasy VIII was originally released for the Sony P
 
 A core feature of Final Fantasy VIII is *Triple Triad*, a collectible card minigame. Triple Triad provides a non-combat means of character growth in Final Fantasy VIII, and can sometimes be frustrating with the rules and the way they spread through regions in the game, especially the Random rule which is my personal bane.
 
-FF8 doesn't have companion books or films, but Triple Triad has shown up in other places. There's one or two official cellphone ports of it, I'm pretty sure I had one on my phone circa 2011 but I can't find a reference to prove it, and it was part of the Final Fantasy Portal App until they sunset the game there. Triple Triad is also available as a minigame in *Final Fantasy XIV*. You can find fangame Triple Triad ports/adaptations out there on sites like itch.io.
+FF8 doesn't have companion books or narrative films, but Triple Triad has shown up in other places. There's one or two official cellphone ports of it, I'm pretty sure I had one on my phone circa 2011 but I can't find a reference to prove it, and it was part of the Final Fantasy Portal App until they sunset the game there. Triple Triad is also available as a minigame in *Final Fantasy XIV*. You can find fangame Triple Triad ports/adaptations out there on sites like itch.io.
 
 ### Other Appearances
 

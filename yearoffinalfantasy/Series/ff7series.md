@@ -20,7 +20,7 @@ Squre Enix later expanded the setting and the story with the *Compilation of Fin
 
 #### Advent Children and Related Media
 
-**Final Fantasy VII: Advent Children** (2005) is a CGI animated film sequel to Final Fantasy VII, set two years after the events of the game. There is an expanded version named *Advent Children Complete* which includes additional material, like a short film adapted from *On the Way to a Smile*.
+**Final Fantasy VII: Advent Children** (2005) is a CGI animated film sequel to Final Fantasy VII, set two years after the events of the game. There is an expanded version named *Advent Children Complete* which includes additional material, such as a short film adapted from the Denzel story in *On the Way to a Smile*.
 
 **Last Order: Final Fantasy VII** (2005) is an anime OVA depicting the Nibelheim incident and also Zack and Cloud's escape to Midgar.
 
