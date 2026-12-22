@@ -28,6 +28,13 @@ A core feature of Final Fantasy VIII is *Triple Triad*, a collectible card minig
 
 FF8 doesn't have companion books or narrative films, but Triple Triad has shown up in other places. There's one or two official cellphone ports of it, I'm pretty sure I had one on my phone circa 2011 but I can't find a reference to prove it, and it was part of the Final Fantasy Portal App until they sunset the game there. Triple Triad is also available as a minigame in *Final Fantasy XIV*. You can find fangame Triple Triad ports/adaptations out there on sites like itch.io.
 
+
+### Chocobo World
+
+Chocobo World was a companion game released to the Sony PocketStation. You played Boko the Chicobo and by playing Chocobo World you could earn items that you could pass back to the main game. I'd forgotten about this until viewer Oronjoker mentioned it to me during one of our FF8 streams.
+
+Chocobo World was included in the original PC release of Final Fantasy VIII.
+
 ### Other Appearances
 
 FF8 characters rarely show up in other media and the game doesn't really have the presence in the collective consciousness as FF7 or FF10 do. The characters do show up in some crossover titles like the *Dissidia* series, mobile games, and *FF Resonance*.
@@ -46,5 +53,6 @@ One great thing about games being available on PC is the modding scene, and whil
 
 - [Final Fantasy VIII on Wikipedia](https://en.wikipedia.org/wiki/Final_Fantasy_VIII)
 - [Triple Triad on Wikipedia](https://en.wikipedia.org/wiki/Triple_Triad)
+- [FF8 PC Announcement Mentioning Chocobo World](https://www.square-enix-games.com/en_GB/games/final-fantasy-viii-pc?utm_source=chatgpt.com)
 
 [Return to the Year of Final Fantasy](/yearoffinalfantasy/)
