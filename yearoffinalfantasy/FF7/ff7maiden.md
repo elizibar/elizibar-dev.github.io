@@ -34,5 +34,6 @@ I want to take a moment to thank Benny Matsuyama for writing the story, and the 
 ### Links
 
 - [Hoshi o Meguru Otome on the Final Fantasy Wiki](https://finalfantasy.fandom.com/wiki/Hoshi_o_Meguru_Otome)
+- [Translation available at LHYeung.net](https://lhyeung.net/lang-en/archives)
 
 [Return to the Year of Final Fantasy](/yearoffinalfantasy/)
