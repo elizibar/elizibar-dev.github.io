@@ -6,19 +6,19 @@ permalink: /yearoffinalfantasy/ff9series/
 
 # Final Fantasy IX Series
 
-THe ninth numbered entry in the series, *Final Fantasy IX* (2000) takes a turn away from the modernism of VII and VIII and casts the series back to the fantasy in its name. The setting lies somewhere between medieval and the magitek steampunk of VI, and is filled with fantastical looking people, environments, and creatures. Mechanically it's also a return back to a more class- or job-based experience, like IV or IV.
+*Final Fantasy IX* was released in 2000, though some online sources claim it was late in 1999. It's been too long since I bought my copy that I don't remember for sure, whichever date is correct I got FF9 soon after it was released. The setting lies somewhere between a high-magic medieval world and magitak steampunk ala FF6. It's filled with fantastical looking people, wonderful environments, and creatures that buck their designs from earlier games in the series. Mechanically it returns back to something more like a Class- or Job-based system like the SNES entries to the series.
 
-The original game was released for the Sony Playstation. It was later ported in a remastered version to modern systems with updated graphics and quality-of-life features.
+Originally released for the Sony Playstation, Final Fantasy IX was later ported to more modern systems in a remastered version. This version brought both updated graphics and quality-of-life features that have been seen in a lot of these updated versions.
 
 ### Tetra Master
 
-Tetra Master is the card minigame in Final Fantasy IX. It was released as an expanded online game in 2002 (called *Tetra Master From Final Fantasy IX*) and was a free to play multiplayer card game as part of Square's PlayOnline service it was shut down in 2010.
+Similar to FF8 with Triple Triad, Final Fantasy IX introduced its own card game called Triple Triad. It saw an online version released in 2002 (*Tetra Master From Final Fantasy XI*) as a free to play multiplayer card game. This multiplayer release was part of Square Enix's PlayOnline service until it was shut down in 2010.
 
 ### Other Media
 
-In 2025 a picture-book was released in Japan that covers Vivi's life with his adoptive grandfather Quan titled *Final Fantasy IX Picture Book: Vivi and Grandpa's Memories for the Sky*. This already gives Final Fantasy IX more spin-off media that Final Fantasy VIII has available.
+In 2025 a Japan-only picture-book was released that shows Vivi's life with his adoptive grandfather Quan. It was titled *Final Fantasy IX Picture: Vivi and Grandpa's Memories for the Sky* and later brought to other markets.
 
-There has been an animated series in the works for many years, currently titled *Final Fantasy IX: The Black Mages' Legacy* which as of this writing in late 2026 has a planned release date in 2028. The premise of the show is a children's cartoon which follow Vivi's children on adventures.
+There has been an animated series based on FF9 in the works for many years. It's current title is *Final Fantasy IX: The Black Mages' Legacy* and is meant to be a children's cartoon which follows Vivi's children as they go on adventures. The show has had a troubled development, and at least one production company has gone out of business while working on it.
 
 # Games
 
