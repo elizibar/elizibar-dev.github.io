@@ -13,7 +13,7 @@ permalink: /yearoffinalfantasy/ff7maiden/
 
 ### Verdict
 
-* The Maiden Who Travels the Planet* is a novella that was never, as far as I can find, officially released into English. It was originally included in an Ultimania guide and has been fan translated on the internet.
+*The Maiden Who Travels the Planet* is a novella that was never, as far as I can find, officially released into English. It was originally included in an Ultimania guide and has been fan translated on the internet.
 
 I found the story to be interesting. It was a little clunky to read, and it's hard to tell if that's because of the original writing or if it's an artifact of the unofficial translation. I read the one available at [LHYeung.net]. There are other fan translations out there as well that might be worth checking out. I wish theree was an official translation, and that it had been included as supplementary material in On the Way to a Smile.
 
