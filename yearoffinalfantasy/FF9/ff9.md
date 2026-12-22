@@ -9,7 +9,7 @@ permalink: /yearoffinalfantasy/ff9/
 **System**: Steam (PC)  
 **Release Date**: April 14, 2016  
 **Related Sub-Series**: [Final Fantasy IX Series](/yearoffinalfantasy/ff9series/)  
-**Date Played**: November 29, 2026 through...
+**Date Played**: November 29, 2026 through December 20, 2026
 
 ### Verdict
 
