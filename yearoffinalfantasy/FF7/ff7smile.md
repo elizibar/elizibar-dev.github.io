@@ -9,17 +9,21 @@ permalink: /yearoffinalfantasy/ff7smile/
 **System**: Book  
 **Release Date**: October 30, 2018  
 **Related Sub-Series**: [Final Fantasy VII Series](/yearoffinalfantasy/ff7series/)  
-**Date Played**: July 26, 2026 through Early-August 2026  
+**Date Read**: July 26, 2026 through Early-August 2026  
 
 ### Verdict
 
-Solid way to bridge the gap between Final Fantasy VII and Advent Children, but as a standalone story it doesn't succeed so well. It gives a good recap and touches on a lot of the cast, focusing on one character at a time in each chapter. Case Denzel is probably the best story, but the characters are all written as individuals - none of them feel or sound the same in their stories.
+*Final Fantasy VII: On the Way to a Smile* is somewhere between an anthology and a novel. Each chapter of it tells a mini-story that fits into a larger narrative, focusing primarily on a single character, which bridges the game between Final Fantasy VII and the start of Advent Children.
 
-No expectations going in, just some good fun. I think it's solid reading for a Final Fantasy fan, but not so great for non-fans.
+I didn't have any expectations going in. I've read a few tie-in novels over the years (Stargate, Aliens, Star Wars, Star Trek, Battletech) and I've seen how much the quality can vary, so I went in with my heart and eyes open.
 
-Red XIII's whole chapter was a different perspective and really showed his struggle to bridge the different parts of his being. Getting more time with Barret to understand why he left Marlene with Tifa and how he went off to dig for oil was great as well.
+It provides a good recap of how the world got where it is at the start of Advent Children, and the Case Denzel chapter really focuses in on that from the perspective of a normal person who's lost so much because of the actions of Sephiroth and the violent reaction of the Lifestream against Meteor. Denzel is a new character, introduced in Advent Children, but his story covers his life up through to the film. (Case Denzel was also adapted into a short film which was included with the Complete edition of Advent Children.)
 
-While there's a lot of individual mini-stories, this book doesn't tell its own whole story. It just covers the way between two stories.
+I don't think it really stands up too well as a complete story... because it's not really telling a complete story. This is a bridge between two other stories, and that leaves it feeling a little hollow even though some of the individual chapters are great.
+
+I mentioned the Case Denzel chapter above, but there are other ones I enjoyed. The crazy adventure Rufus Shinra goes through after the Diamond Weapon attack on Midgar is laid out in its own chapter, and not only explains what happened to him and how he became so injured in Advent Children, it also tells a story of struggle and triumph with a full story arc. The chapter for Red XIII / Nanaki explores the boundary between his Human-like and Beast-like sides, and his struggle to come to terms with both halves of his being. As a story it's somewhat irrelevant to the overall narrative arc, but I was engrossed in what Nanaki was doing and how his perception and priorities shifted around.
+
+The characters are all well-written, and they feel like the same characters from Final Fantasy VII. This isn't essential reading by any stretch of the imagination, but I enjoyed my time with On the Way to a Smile and anyone who wants to go deeper into the world of FF7 is advised to give it a read.
 
 ### YouTube Links
 

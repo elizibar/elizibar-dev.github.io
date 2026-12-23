@@ -14,17 +14,23 @@ permalink: /yearoffinalfantasy/ff7turks/
 **System**: Book  
 **Release Date**: January 22, 2019  
 **Related Sub-Series**: [Final Fantasy VII Series](/yearoffinalfantasy/ff7series/)  
-**Date Played**: Early-August 2026 through Mid-August 2026  
+**Date Read**: Early-August 2026 through Mid-August 2026  
 
 ### Verdict
 
-I ended up having a blast with this book. Seeing how Kadaj and the other villains from Advent Children started out, and just how crazy they are, was great - and also a surprise. I never could have guessed the story would go there.
+I wasn't entirely sold on *Final Fantasy VII: The Kids Are Alright: A Turks Side Story* at the start. It was introducing a new group of characters, and they didn't initially seem particularly likable. Once it got going it turned into a fun adventure story.
 
-I didn't know what to think going in, and the opening chapter or two were rough, but once the story got rolling I really loved it. Yeah, I think this is a solid recommendation for anyone who wants to see how Advent Children comes about from the perspective of the Turks and Shinra instead of the main cast.
+While there was some roughness to the story, likely due to the translation, there were two areas that I think it excelled in. 
 
-I really like how this helped give a great sense of what life is like in the FF7 world post-Meteor. Checking back in on Don Corneo was also a nice bit. The main character is a little bit more of an idiot than I would have liked. But if he hadn't been so dumb, I guess the story would have been very different.
+First off, it was really need to see what life was like for normal people in that post-FF7, pre-Advent Children world. Life was hard, and this story does its best to immerse us into the struggles of our protagonist, a guy who's a bit weird and needs to do a whole lot of growing up on short notice. His interactions with the people of the metropolis formerly known as Midgar, with the remnants of Shinra Electric Power Company, especially the Turks, and then his adventure to the West of Midgar all showed how the world was holding up after a major cataclysm.
 
-Unlike On the Way to a Smile, this at least told a complete story with a beginning, middle, and end. It starts slow, but gets rolling good and fast. The main characters are all weird and eccentric. Maybe a bit too much.
+Second, this story goes into Kadaj and his fight with the Turks that leads to the scenes at the beginning of Advent Children, which really makes this feel like it belongs in the canon of the Compendium of Final Fantasy VII instead of a random story about characters I didn't know. That part was maybe the most interesting bit to me, really. While this story follows Evan Townshend, a new character, the part of the title that says "A Turks Side Story" is on target. They're recurring characters here, interacting with the main character over and over, as they work through orders from their boss, the new President Shinra, and moving the story along almost as much as Evan does. Kadaj is right out of Advent Children in terms of his behavior. He's over the top, and overpowered, making his appearance in the novel a big exclamation point in the story.
+
+Evan Townshend is a bit of an idiot, and he's got serious baggage from what he thinks happened earlier in his life. There's resentment and bitterness that he tries to hide with his persona, but it keeps dragging him down and leading him into one bad decision after another. I guess if he was any other way, the story wouldn't have gone in the interesting and entertaining direction that it went in.
+
+We get a nice little tour of the FF7 world, vaguely following a similar path to the one the party takes in FF7. Evan runs into a few familiar faces beyond the titular Turks, and the stakes steadily get raised as the story goes along. The ending was satisfying, and there's a nice punch or two action along the way.
+
+The other Compilation book, On the Way to a Smile, told a segmented narrative with focus chapters exploring what each of the FF7 cast members was doing between FF7 and Advent Children, telling pieces of a bigger story, but it wasn't a complete narrative. The Kids Are Alright tells a complete narrative, beginning through end, and by the end of the book I couldn't put it down. I binged the last third of it in one sitting and had a great time with it.
 
 ### YouTube Links
 
