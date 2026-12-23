@@ -13,7 +13,7 @@ permalink: /yearoffinalfantasy/ff7smile/
 
 ### Verdict
 
-*Final Fantasy VII: On the Way to a Smile* is somewhere between an anthology and a novel. Each chapter of it tells a mini-story that fits into a larger narrative, focusing primarily on a single character, which bridges the game between Final Fantasy VII and the start of Advent Children.
+*Final Fantasy VII: On the Way to a Smile* is somewhere between an anthology and a novel. Each chapter of it tells a mini-story that fits into a larger narrative, focusing primarily on a single character, which bridges the gap between Final Fantasy VII and the start of Advent Children.
 
 I didn't have any expectations going in. I've read a few tie-in novels over the years (Stargate, Aliens, Star Wars, Star Trek, Battletech) and I've seen how much the quality can vary, so I went in with my heart and eyes open.
 

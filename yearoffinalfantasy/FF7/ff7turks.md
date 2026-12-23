@@ -7,7 +7,7 @@ permalink: /yearoffinalfantasy/ff7turks/
 # Final Fantasy VII: The Kids Are Alright: A Turks Side Story
 
 <figure style="float: right; margin: 0 0 20px 20px; width: 260px;">
-  <img src="/assets/images/FF/eventownshendwigglypain.gif" alt="Even Townshed Wiggly Paint Doodle" style="width: 100%; border-radius: 8px;">
+  <img src="/assets/images/FF/eventownshendwigglypain.gif" alt="Even Townshend Wiggly Paint Doodle" style="width: 100%; border-radius: 8px;">
   <figcaption><strong>The Hat is Alright: A Haberdasher Side Story</strong></figcaption>
 </figure>
 
@@ -22,9 +22,9 @@ I wasn't entirely sold on *Final Fantasy VII: The Kids Are Alright: A Turks Side
 
 While there was some roughness to the story, likely due to the translation, there were two areas that I think it excelled in. 
 
-First off, it was really need to see what life was like for normal people in that post-FF7, pre-Advent Children world. Life was hard, and this story does its best to immerse us into the struggles of our protagonist, a guy who's a bit weird and needs to do a whole lot of growing up on short notice. His interactions with the people of the metropolis formerly known as Midgar, with the remnants of Shinra Electric Power Company, especially the Turks, and then his adventure to the West of Midgar all showed how the world was holding up after a major cataclysm.
+First off, it was really neat to see what life was like for normal people in that post-FF7, pre-Advent Children world. Life was hard, and this story does its best to immerse us into the struggles of our protagonist, a guy who's a bit weird and needs to do a whole lot of growing up on short notice. His interactions with the people of the metropolis formerly known as Midgar, with the remnants of Shinra Electric Power Company, especially the Turks, and then his adventure to the West of Midgar all showed how the world was holding up after a major cataclysm.
 
-Second, this story goes into Kadaj and his fight with the Turks that leads to the scenes at the beginning of Advent Children, which really makes this feel like it belongs in the canon of the Compendium of Final Fantasy VII instead of a random story about characters I didn't know. That part was maybe the most interesting bit to me, really. While this story follows Evan Townshend, a new character, the part of the title that says "A Turks Side Story" is on target. They're recurring characters here, interacting with the main character over and over, as they work through orders from their boss, the new President Shinra, and moving the story along almost as much as Evan does. Kadaj is right out of Advent Children in terms of his behavior. He's over the top, and overpowered, making his appearance in the novel a big exclamation point in the story.
+Second, this story goes into Kadaj and his fight with the Turks that leads to the scenes at the beginning of Advent Children, which really makes this feel like it belongs in the canon of the Compilation of Final Fantasy VII instead of a random story about characters I didn't know. That part was maybe the most interesting bit to me, really. While this story follows Evan Townshend, a new character, the part of the title that says "A Turks Side Story" is on target. They're recurring characters here, interacting with the main character over and over, as they work through orders from their boss, the new President Shinra, and moving the story along almost as much as Evan does. Kadaj is right out of Advent Children in terms of his behavior. He's over the top, and overpowered, making his appearance in the novel a big exclamation point in the story.
 
 Evan Townshend is a bit of an idiot, and he's got serious baggage from what he thinks happened earlier in his life. There's resentment and bitterness that he tries to hide with his persona, but it keeps dragging him down and leading him into one bad decision after another. I guess if he was any other way, the story wouldn't have gone in the interesting and entertaining direction that it went in.
 
