@@ -6,27 +6,27 @@ permalink: /yearoffinalfantasy/fabula/
 
 # Fabula Nova Crystallis
 
-*Fabula Nova Crystallis Final Fantasy* is a collection of games linked together with a common mythology. The series / project was announced in the mid-2000s as a multi-game universe, intended to be similar to the Compilation of Final Fantasy VII. Though it, in my opinion, looks a lot messier than the FF7-related games.
+*Fabula Nova Crystallis Final Fantasy* is a collection of games linked together with a common mythology, and was intended to be something like the Compilation of Final Fantasy VII though it never quite gelled in the same way that the FF7 themed games did in terms of narrative. Announced in 2006, the first game in the series was Final Fantasy XIII released several years later. And the three distinct "branches" of the series are all fairly distinct from each other in terms of setting.
 
 ### The Lightning Trilogy
 
-The core part of the Fabula Nova Crystallis setting is built around Final Fantasy XIII and follows the character of Lightning. This consists of a trilogy of games that form a single narrative arc.
+The so-called Lightning Trilogy is a set of three games that started with *Final Fantasy XIII* and follows the story of the character named Lightning.
 
 - **Final Fantasy XIII** (2009)
 - **Final Fantasy XIII-2** (2011)
 - **Lightning Returns: Final Fantasy XIII** (2013)
 
-There are several pieces of written fiction, short novels and web stories (like *Episode Zero: Promise*) that expand on this trilogy of games.
+In addition to the game trilogy, there's a published book (*Episode Zero: Promise*) and some novella-length stories that were released online that tie-in and expand on the story.
 
 ### Type-0 and the Agito Project
 
-**Final Fantasy Type-0** which was originally announced as *Final Fantasy Agito XIII* is an action RPG. It follows a group of students named Class Zero as they fight in a war.
+**Final Fantasy Type-0** which was originally announced as *Final Fantasy Agito XIII* is an action RPG. Type-0 follows a group of students named Class Zero as they fight in a war.
 
-There was a free to play mobile game spin-off called *Final Fantasy Agito* but it was shut down. And an HD release titled *Final Fantasy Type-0 HD* brought the game to more platforms.
+Type-0 had a couple of spin-off mobile games, both of which were shut down after brief runs. There is also a remastered version which brought the game to additional platforms.
 
 ### Versus XIII and Final Fantasy XV
 
-**Final Fantasy XV** was originally announced as *Final Fantasy Versus XIII* as a core part of the Fabula Nova Crystallis setting. Over its long development it was reworked and renamed, and it shed a lot of the shared background with the rest of the Fabula Nova Crystallis series and is more or less its own thing, with its own set of spin-off and side material.
+**Final Fantasy XV** was originally announced as *Final Fantasy Versus XIII*. Over the course of its long development cycle it was reworked to include fewer direct connections to the Fabula Nova Crystallis series and eventually renamed. Final Fantasy XV is backed up by a number of DLCs.
 
 # Games
 
