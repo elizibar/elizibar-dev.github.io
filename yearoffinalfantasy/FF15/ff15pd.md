@@ -17,7 +17,7 @@ This gameplay experience was a bit of an experiment on my part. The *Platinum De
 
 Without much prep work, and no testing, I found a way to get it running via an emulator.
 
-It started out curiously and hopeful enough, but writing this a few weeks later all I can remember are the glitchy graphics which I'm sure we can attribute to the emulation layer.
+It started out curiously and hopeful enough, but writing this a few weeks later all I can remember are the glitchy graphics which I'm sure we can attribute to the emulation layer. The glitches seem like they could cause a headache or worse in a person, so I'm not sure I'll put the video up on YouTube. It just doesn't seem like a safe experience to share.
 
 It's a shame that the experience wasn't playable, because I was looking forward to trying this out. Maybe we'll try it again in the future sometime.
 
