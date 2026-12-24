@@ -6,9 +6,7 @@ permalink: /feartober/
 
 # FEARtober
 
-Every October I return to the *F.E.A.R.* series (and a few extra horrors) for a seasonal run.  
-
-What started in 2017 as a simple playthrough of the original game has become an annual tradition of dread, multiplayer experiments, side horrors, and the occasional comic interlude.
+A lot of people like to say "Spooktober" but for me? It's FEARtober every year. That means we try to find a new way to experience the *F.E.A.R.* series of games, and then play some other horror games or otherwise have a scary good time. It started in 2017 as a simple playthrough of the original F.E.A.R. game and has become an annual tradition of **FEAR**.
 
 ### 2026
 - [F.E.A.R.](/feartober/fear/) with EchoPatch
