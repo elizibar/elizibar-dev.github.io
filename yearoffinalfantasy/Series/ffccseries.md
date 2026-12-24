@@ -6,7 +6,7 @@ permalink: /yearoffinalfantasy/ffccseries/
 
 # Final Fantasy Crystal Chronicles Series
 
-*Final Fantasy Crystal Chronicles* is a spin-off series that began with the 2003 GameCube title of the same name. It was developed by The Game Designers Studio (a Square Enix subsidiary) and is set in a shared world populated by four tribes – Clavats, Lilties, Yukes, and Selkies – that must contend with a poisonous miasma and the crystals that protect them from it. The series is known for experimental multiplayer ideas, a more fairy-tale tone than many mainline entries, and a strong emphasis on cooperative play in its earlier titles.
+Placeholder
 
 ### Main Games
 
