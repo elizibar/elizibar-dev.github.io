@@ -154,5 +154,6 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - [FF Block Breaker](/yearoffinalfantasy/ffbb/) (aka FF Brick Breaker)
 - [Final Fantasy: The Spirits Within](/yearoffinalfantasy/ffsw/)
 - **Final Fantasy: Unlimited**
+- **FF Unlimited with a U** (https://keitaiwiki.com/wiki/Final_Fantasy:_Unlimited_with_U)
 
 More to come... probably.
