@@ -1,7 +1,7 @@
 ---
 title: "Final Fantasy Resonance"
 layout: default
-permalink: /yearoffinalfantasy/game-name/
+permalink: /yearoffinalfantasy/ffr/
 ---
 
 # Game Name
