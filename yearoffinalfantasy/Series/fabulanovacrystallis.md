@@ -1,5 +1,5 @@
 ---
-title: "Fabula Nova Crystallis"
+title: "Fabula Nova Crystallis Series"
 layout: default
 permalink: /yearoffinalfantasy/fabula/
 ---
