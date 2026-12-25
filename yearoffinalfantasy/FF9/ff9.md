@@ -15,11 +15,11 @@ permalink: /yearoffinalfantasy/ff9/
 
 Coming back to *Final Fantasy IX* was a heck of an experience. I simply forgot so much of it, and more than any other Final Fantasy game that we've played so far it felt new.
 
-The world of FF9 goes back to something more like the magitek world of FF6 or the high fantasy mishmash for FF5 than the more modernized worlds featured in FF7 and FF8. This is good and bad. At the time, I remember being disappointed that we weren't getting another game that felt like FF7 or FF8 with a high-tech world and tons of character customization. But playing through this time, I don't feel the same way. I like a lot of the FF9 world. The mystery of the Mist, the airships, the varied locations that range from the feudal city of Alexandria to the industralizing metropolis of Lindblum to the Cleyrans who live in a giant tree. The setting brings a joyful sense of wonder to the game.
+The world of FF9 goes back to something more like the magitek world of FF6 or the high fantasy mishmash for FF5 than the more modernized worlds featured in FF7 and FF8. This is good and bad. At the time, I remember being disappointed that we weren't getting another game that felt like FF7 or FF8 with a high-tech world and tons of character customization. But playing through this time, I don't feel the same way. I like a lot of the FF9 world. The mystery of the Mist, the airships, the varied locations that range from the feudal city of Alexandria to the industrializing metropolis of Lindblum to the Cleyrans who live in a giant tree. The setting brings a joyful sense of wonder to the game.
 
 Plot wise FF9 starts out strong, with a kidnapping scheme that leads immediately into danger for the party. It starts out small, with Zidane (the main character) and his cohorts in Tantalus (a band of thieves) trying to survive a dangerous forest on their way back to their home. We meet Vivi soon enough, a Black Mage, and Steiner, a brave knight with a stickler for the rules, and the adventure is on, with the party adventuring through ice caves, small towns that hold secrets, and that small town is the jumping off point for the big adventure.
 
-Along the way we meet people transformed into creatures, hordes of fanciful bad guys, and a villain who's responsible for the entire mess. That villain, named Kuja, doesn't weight quite as heavy over Final Fantasy IX as Sephiroth does over VII, but the deeper into the story we go, the greater his influence and presence in events.
+Along the way we meet people transformed into creatures, hordes of fanciful bad guys, and a villain who's responsible for the entire mess. That villain, named Kuja, doesn't weigh quite as heavy over Final Fantasy IX as Sephiroth does over VII, but the deeper into the story we go, the greater his influence and presence in events.
 
 FF9 is chock full of big events that have big pops. Early on there's a boss named Black Waltz, and his cool look is one of the things I did remember about FF9. Along the way we see things like dragons fighting airships and Eidolons (FF9's version of summons) being brought into the battlefield to cause devastation.
 
@@ -37,11 +37,11 @@ The deeper into the game we got, the more FF9's rendition of the Active Time Bat
 
 If I had simply been playing the game and not trying to get everything I could out of it, I think I'd have had a more fun and less frustrating time. Though I have to say those frustrations weren't that bad.
 
-Life hack: Memoria let's you turn off the battle "swirl" that starts every random encounter. This will save you time as you explore and grind.
+Life hack: Memoria lets you turn off the battle "swirl" that starts every random encounter. This will save you time as you explore and grind.
 
 My final analysis is that I liked FF9 a lot more on this playthrough than I did the last time I played it. It all seemed to gel together better, and maybe that's just because I'm a little older and hopefully a little wiser.
 
-One last note, the version of the game I played, available on Steam, is just called "Final Fantasy IX" but it's more like a remaster with enhanced graphics and some built in cheat and quality of life functionality and not direct port of the Playstation game with the exact same gameplay experience.
+One last note, the version of the game I played, available on Steam, is just called "Final Fantasy IX" but it's more like a remaster with enhanced graphics and some built in cheat and quality of life functionality and not a direct port of the Playstation game with the exact same gameplay experience.
 
 ### YouTube Links
 
