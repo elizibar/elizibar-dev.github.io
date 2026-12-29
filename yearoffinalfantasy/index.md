@@ -76,7 +76,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - [Final Fantasy IX](/yearoffinalfantasy/ff9/)
 
 ### [Final Fantasy X](/yearoffinalfantasy/ff10series/)
-- **Final Fantasy X HD Remaster**
+- [Final Fantasy X HD Remaster](/yearoffinalfantasy/ff10/)
 - **Final Fantasy X-2 HD Remaster**
 
 ### [Final Fantasy XI](/yearoffinalfantasy/ff11series/)
@@ -153,7 +153,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - **Final Fantasy Explorers**
 - [FF Block Breaker](/yearoffinalfantasy/ffbb/) (aka FF Brick Breaker)
 - [Final Fantasy: The Spirits Within](/yearoffinalfantasy/ffsw/)
-- **Final Fantasy: Unlimited**
+- [Final Fantasy: Unlimited](/yearoffinalfantasy/ffushow/)
 - **FF Unlimited with a U** (https://keitaiwiki.com/wiki/Final_Fantasy:_Unlimited_with_U)
 
 More to come... probably.
